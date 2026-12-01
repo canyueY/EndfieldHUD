@@ -1,0 +1,49 @@
+{
+  "id": "network.logs",
+  "title": "运行日志",
+  "subtitle": "EVENT LOG",
+  "section": "近期事件",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "network.logs.0",
+      "component": "AppListRow",
+      "label": "10:12:04",
+      "value": "INFO · 配置载入完成",
+      "action": null,
+      "target": null
+    },
+    {
+      "id": "network.logs.1",
+      "component": "AppListRow",
+      "label": "10:12:05",
+      "value": "INFO · 控制器已连接",
+      "action": null,
+      "target": null
+    },
+    {
+      "id": "network.logs.2",
+      "component": "AppListRow",
+      "label": "10:13:18",
+      "value": "WARN · 节点 C 测试超时",
+      "action": null,
+      "target": null
+    },
+    {
+      "id": "network.logs.3",
+      "component": "AppListRow",
+      "label": "清空显示",
+      "value": "清理本次日志",
+      "action": "proxy.clearLog",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

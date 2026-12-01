@@ -1,0 +1,49 @@
+{
+  "id": "ConfigDiffSheet",
+  "nativeBase": "Popover",
+  "size": [
+    350,
+    155
+  ],
+  "minimum": [
+    72,
+    155
+  ],
+  "anchor": "topLeft",
+  "padding": [
+    12,
+    6
+  ],
+  "hitShape": "native control rect clipped by scroll viewport",
+  "icon": "assets/icons/ConfigDiffSheet.svg",
+  "opticalSize": 16,
+  "layers": [
+    "plate",
+    "edge",
+    "glyph",
+    "label",
+    "value",
+    "state",
+    "focus"
+  ],
+  "type": "rowLabel / rowSublabel",
+  "bind": "ConfigDiff",
+  "action": "proxy.applyProfile",
+  "states": {
+    "normal": "原始底板",
+    "hover": "提亮与原生 sheen",
+    "pressed": "原生按钮压下",
+    "focus": "双线焦点轮廓",
+    "selected": "勾标与左侧标记",
+    "disabled": "35% 不透明且禁止激活",
+    "loading": "进度条与等待标签",
+    "empty": "空态文字与恢复入口",
+    "error": "错误符号与原因",
+    "offline": "断线标记与重连",
+    "stale": "上次读回时间",
+    "dragging": "提升被拖对象",
+    "drop-target": "插入线和位置描述"
+  },
+  "resize": "stretch plate, reserve value, ellipsize label",
+  "motion": "motion/ConfigDiffSheet.json"
+}

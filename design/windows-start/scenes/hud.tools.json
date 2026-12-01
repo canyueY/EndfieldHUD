@@ -1,0 +1,209 @@
+{
+  "id": "hud.tools",
+  "title": "工具库",
+  "subtitle": "HUD TOOLS",
+  "section": "腕表模块",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "tiles",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "hud.tools.0",
+      "component": "SystemLocationTile",
+      "label": "便笺",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.1",
+      "component": "SystemLocationTile",
+      "label": "文件暂存架",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.2",
+      "component": "SystemLocationTile",
+      "label": "剪贴板",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.3",
+      "component": "SystemLocationTile",
+      "label": "音量",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.4",
+      "component": "SystemLocationTile",
+      "label": "工作模式",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.5",
+      "component": "SystemLocationTile",
+      "label": "事件日志",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.6",
+      "component": "SystemLocationTile",
+      "label": "地图",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.7",
+      "component": "SystemLocationTile",
+      "label": "应用快捷方式",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.8",
+      "component": "SystemLocationTile",
+      "label": "当前播放",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.9",
+      "component": "SystemLocationTile",
+      "label": "账号绑定",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.10",
+      "component": "SystemLocationTile",
+      "label": "投影",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.11",
+      "component": "SystemLocationTile",
+      "label": "阅读器",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.12",
+      "component": "SystemLocationTile",
+      "label": "档案库",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.13",
+      "component": "SystemLocationTile",
+      "label": "影像加工",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.14",
+      "component": "SystemLocationTile",
+      "label": "日历",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.15",
+      "component": "SystemLocationTile",
+      "label": "小游戏",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.16",
+      "component": "SystemLocationTile",
+      "label": "系统设置",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.17",
+      "component": "SystemLocationTile",
+      "label": "显示设置",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.18",
+      "component": "SystemLocationTile",
+      "label": "快捷键",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.19",
+      "component": "SystemLocationTile",
+      "label": "关于",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.20",
+      "component": "SystemLocationTile",
+      "label": "存储",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.21",
+      "component": "SystemLocationTile",
+      "label": "活动监视器",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.22",
+      "component": "SystemLocationTile",
+      "label": "电源",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    },
+    {
+      "id": "hud.tools.23",
+      "component": "SystemLocationTile",
+      "label": "个人名片",
+      "value": "HUD 模块",
+      "action": "hud.openModule",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

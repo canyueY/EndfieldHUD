@@ -1,0 +1,49 @@
+{
+  "id": "network.proxies",
+  "title": "策略组与节点",
+  "subtitle": "PROXY GROUPS",
+  "section": "节点选择",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "network.proxies.0",
+      "component": "NodeRow",
+      "label": "自动选择",
+      "value": "当前策略组",
+      "action": "proxy.testDelay",
+      "target": null
+    },
+    {
+      "id": "network.proxies.1",
+      "component": "NodeRow",
+      "label": "节点 A",
+      "value": "32 ms · 当前节点",
+      "action": "proxy.selectNode",
+      "target": null
+    },
+    {
+      "id": "network.proxies.2",
+      "component": "NodeRow",
+      "label": "节点 B",
+      "value": "48 ms · 可选",
+      "action": "proxy.selectNode",
+      "target": null
+    },
+    {
+      "id": "network.proxies.3",
+      "component": "NodeRow",
+      "label": "节点 C",
+      "value": "超时 · 上次测试",
+      "action": "proxy.testDelay",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

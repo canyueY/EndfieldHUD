@@ -1,0 +1,224 @@
+{
+  "cases": [
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":1,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":16}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"yellow\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":2,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":24}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"yellow\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":2,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125}],\"viewport\":{\"centerX\":0.2,\"centerY\":0.3747605555555556,\"zoom\":24}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"yellow\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.2,\"centerY\":0.3747605555555556,\"zoom\":24}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":3,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":72}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"yellow\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":3,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125}],\"viewport\":{\"centerX\":0.2,\"centerY\":0.3747605555555556,\"zoom\":72}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"yellow\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.2,\"centerY\":0.3747605555555556,\"zoom\":72}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":3,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":24}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"yellow\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":24}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":72}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"yellow\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":72}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":null}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"yellow\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"yellow\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"yellow\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"green\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"green\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": false,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"unknown\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": false,
+      "input": "{\"version\":0,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": false,
+      "input": "{\"version\":5,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4.0,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": false,
+      "input": "{\"version\":3.5,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": false,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":1,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": false,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":-1,\"zoom\":3}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":128}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":128}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2}}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2}}"
+    },
+    {
+      "accepted": false,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"},{\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": false,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":1.5}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":1.5}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":1}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":1}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":2.05}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.05}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3},\"wideZoom\":1.5}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":0.5}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":2.1}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":3,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":1.5}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1}}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":null}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1}}"
+    },
+    {
+      "accepted": false,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":\"1.5\"}"
+    },
+    {
+      "accepted": true,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":1.5},\"wideZoom\":null}",
+      "snapshot": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":1.5}}"
+    },
+    {
+      "accepted": false,
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":0.5},\"wideZoom\":null}"
+    },
+    {
+      "accepted": false,
+      "input": "{broken"
+    }
+  ],
+  "writes": [
+    {
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}",
+      "output": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":1.5}",
+      "zoom": 1.5
+    },
+    {
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}",
+      "output": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":1}",
+      "zoom": 1
+    },
+    {
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}",
+      "output": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1}}",
+      "zoom": 2.1
+    },
+    {
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}",
+      "output": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":2.0999}",
+      "zoom": 2.0999
+    },
+    {
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3}}",
+      "output": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":4}}",
+      "zoom": 4
+    },
+    {
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3},\"wideZoom\":1.5}",
+      "output": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":1.5}",
+      "zoom": 1.5
+    },
+    {
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3},\"wideZoom\":1.5}",
+      "output": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":1}",
+      "zoom": 1
+    },
+    {
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3},\"wideZoom\":1.5}",
+      "output": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1}}",
+      "zoom": 2.1
+    },
+    {
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3},\"wideZoom\":1.5}",
+      "output": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":2.1},\"wideZoom\":2.0999}",
+      "zoom": 2.0999
+    },
+    {
+      "input": "{\"version\":4,\"pins\":[{\"id\":\"aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee\",\"x\":0.25,\"y\":0.75,\"createdAt\":-12345.125,\"style\":\"player\"}],\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":3},\"wideZoom\":1.5}",
+      "output": "{\"pins\":[{\"createdAt\":-12345.125,\"id\":\"AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE\",\"style\":\"player\",\"x\":0.25,\"y\":0.75}],\"version\":4,\"viewport\":{\"centerX\":0.8168275,\"centerY\":0.3747605555555556,\"zoom\":4}}",
+      "zoom": 4
+    }
+  ],
+  "source": {
+    "path": "Sources/WorldMapStore.swift",
+    "sha256": "67f16c793da512af0ad368f4703fba6cee1e5495f60bee14c58fafedbef95d2d"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "recent.all",
+  "title": "最近项目",
+  "subtitle": "RECENT FILES",
+  "section": "最近打开",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "recent.all.0",
+      "component": "RecentDocumentCard",
+      "label": "项目记录.txt",
+      "value": "今天 09:42 · 文档",
+      "action": "recent.open",
+      "target": null
+    },
+    {
+      "id": "recent.all.1",
+      "component": "RecentDocumentCard",
+      "label": "布局草图.png",
+      "value": "昨天 18:10 · 图片",
+      "action": "recent.open",
+      "target": null
+    },
+    {
+      "id": "recent.all.2",
+      "component": "RecentDocumentCard",
+      "label": "组件清单.csv",
+      "value": "昨天 15:28 · 文档",
+      "action": "recent.open",
+      "target": null
+    },
+    {
+      "id": "recent.all.3",
+      "component": "RecentDocumentCard",
+      "label": "清空使用记录",
+      "value": "仅本菜单记录",
+      "action": "recent.clearOwnedHistory",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

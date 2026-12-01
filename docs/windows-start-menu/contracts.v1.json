@@ -1,0 +1,58 @@
+{
+  "contractVersion": "1.0.0-draft",
+  "status": "proposed-not-implemented",
+  "ownership": {"visual": "GPT-6.2 Astra", "runtime": "Grok", "shared": "schema and resource IDs"},
+  "coordinateSystem": {"unit": "logical-px", "referenceSubpage": [590, 510], "origin": "top-left", "dpi": "host-transform", "hitTest": "same-transform-as-renderer"},
+  "screenIds": ["start.setup", "start.home", "apps.all", "search.results", "pins.folder", "recent.all", "start.tasks", "system.account", "system.power", "system.tools", "hud.tools", "start.settings", "system.capabilities", "network.overview", "network.profiles", "network.proxies", "network.rules", "network.connections", "network.logs", "network.settings", "network.recovery"],
+  "slotRoutes": [
+    {"plate": "system", "glyph": "home", "screenId": "start.home"},
+    {"plate": "display", "glyph": "clash", "screenId": "network.overview"},
+    {"plate": "hotkeys", "glyph": "todo", "screenId": "start.tasks"},
+    {"plate": "about", "glyph": "settings", "screenId": "start.settings"}
+  ],
+  "prototypeOnlyScreenIds": ["preview.todo"],
+  "componentIds": ["SearchField", "PinnedAppTile", "PinnedFolderTile", "AppListRow", "AlphabetIndex", "SearchResultRow", "RecentDocumentCard", "AccountSessionCard", "PowerActionSheet", "SystemLocationTile", "CapabilityCard", "ProxyStatusCapsule", "ProfileCard", "ProxyGroupCard", "NodeRow", "LatencyBadge", "TrafficReadout", "ConnectionRow", "RuleRow", "ConfigDiffSheet", "RestoreBanner"],
+  "states": ["normal", "hover", "pressed", "focus", "selected", "disabled", "loading", "empty", "error", "offline", "stale", "dragging", "drop-target"],
+  "actionIds": ["menu.show", "menu.hide", "menu.openNative", "screen.navigate", "app.launch", "app.runAsAdmin", "app.openLocation", "app.openSettings", "app.uninstall", "app.showRecent", "app.taskbarDelegate", "pin.add", "pin.remove", "pin.move", "pin.createFolder", "pin.renameFolder", "pin.import", "pin.export", "search.query", "search.cancel", "search.openSystem", "search.openWeb", "recent.open", "recent.hide", "recent.clearOwnedHistory", "account.openSettings", "session.lock", "session.signOut", "session.switchUser", "power.shutdown", "power.restart", "power.sleep", "power.hibernate", "power.advancedStartup", "power.updateDelegate", "system.openLocation", "system.openTool", "system.delegate", "hud.openModule", "settings.update", "task.add", "task.toggle", "proxy.connectController", "proxy.disconnectController", "proxy.importProfile", "proxy.updateProfile", "proxy.applyProfile", "proxy.selectNode", "proxy.testDelay", "proxy.setMode", "proxy.setSystemProxy", "proxy.setTun", "proxy.updateOverrides", "proxy.closeConnection", "proxy.clearLog", "proxy.startCore", "proxy.stopCore", "proxy.updateCore", "proxy.rollbackCore", "proxy.restoreOwnedNetwork"],
+  "errorCodes": ["unsupported", "policyBlocked", "permissionDenied", "cancelled", "notFound", "staleRevision", "invalidInput", "invalidConfig", "indexUnavailable", "portConflict", "controllerUnauthorized", "controllerUnavailable", "coreExited", "networkUnavailable", "timeout", "externalOwnership", "rollbackFailed", "internalError"],
+  "viewModels": {
+    "AppEntry": {"required": ["id", "displayName", "launchKind", "iconResourceId", "capabilities"], "launchKinds": ["exe", "lnk", "aumid", "uri"], "optional": ["category", "isNew", "isPinned", "lastUsedAt", "recentDocuments"]},
+    "PinEntry": {"required": ["id", "kind", "targetId", "order"], "kinds": ["app", "file", "folder", "website", "system", "hud", "group"]},
+    "SearchResults": {"required": ["queryGeneration", "query", "items", "providerStates", "isComplete"], "categories": ["apps", "files", "folders", "settings", "web", "commands", "hud"]},
+    "ProxyState": {"required": ["mode", "coreState", "providerKind", "profileId", "systemProxy", "tun", "capabilities"], "providerKinds": ["externalController", "managedMihomo"], "coreStates": ["disconnected", "connecting", "ready", "applying", "degraded", "failed", "stopping"], "neverInclude": ["controllerSecret", "subscriptionUrl", "credentialPlaintext"]},
+    "ProxyNode": {"required": ["id", "displayName", "type", "delayStatus"], "delayStatus": ["notTested", "testing", "ok", "timeout", "unreachable"], "optional": ["delayMs", "isSelected", "lastTestAt", "providerId"]},
+    "SubscriptionUsage": {"required": ["availability"], "availability": ["supported", "notProvided", "stale"], "optional": ["uploadBytes", "downloadBytes", "totalBytes", "expiresAt"]},
+    "TaskItem": {"required": ["id", "title", "done"], "limits": {"title": "1..160 trimmed characters"}},
+    "AccountSession": {"required": ["displayName", "accountKind"], "accountKinds": ["microsoft", "local", "unavailable"], "optional": ["email"], "neverInclude": ["password", "token", "credentialPlaintext"]}
+  },
+  "schemas": {
+    "Action": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object", "additionalProperties": false,
+      "required": ["contractVersion", "requestId", "actionId", "expectedRevision", "payload"],
+      "properties": {"contractVersion": {"const": "1.0.0-draft"}, "requestId": {"type": "string", "minLength": 1}, "actionId": {"type": "string", "minLength": 1}, "expectedRevision": {"type": "integer", "minimum": 0}, "payload": {"type": "object"}},
+      "$comment": "Envelope only. Before implementation Grok must generate discriminated payload schemas for each actionId and enforce the actionIds allowlist. User input is never a shell command."
+    },
+    "ActionResult": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object", "additionalProperties": false,
+      "required": ["requestId", "status", "revision"],
+      "properties": {"requestId": {"type": "string"}, "status": {"enum": ["completed", "delegated", "cancelled", "failed"]}, "revision": {"type": "integer", "minimum": 0}, "errorCode": {"type": "string"}, "messageKey": {"type": "string"}, "detailsRedacted": {"type": "object"}, "readback": {"type": "object"}}
+    },
+    "Capability": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "mode", "enabled", "reason"],
+      "properties": {"id": {"type": "string"}, "mode": {"enum": ["native", "delegate", "unavailable"]}, "enabled": {"type": "boolean"}, "reason": {"type": ["string", "null"]}, "delegateTargetId": {"type": "string"}}
+    },
+    "Asset": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "required": ["id", "path", "kind", "logicalSize", "pivot", "states", "source", "license", "sha256"],
+      "properties": {"id": {"type": "string"}, "path": {"type": "string"}, "kind": {"enum": ["vector", "raster", "geometry", "font", "motion", "layout"]}, "logicalSize": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2}, "pivot": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2}, "states": {"type": "array", "items": {"type": "string"}}, "source": {"type": "string"}, "license": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+      "$comment": "Validate relative paths, file hashes, state/token references, hit shapes and scalable bounds in the resource compiler. This proposal is not an existing renderer format."
+    }
+  },
+  "exampleAction": {"contractVersion": "1.0.0-draft", "requestId": "example-request-001", "actionId": "proxy.selectNode", "expectedRevision": 42, "payload": {"profileId": "fixture-profile", "groupId": "fixture-group", "nodeId": "fixture-node"}},
+  "deliveryRules": ["All examples and fixtures are synthetic and labeled.", "Visual prototype only emits actions; Grok runtime owns side effects and actual status.", "Schema/action changes are versioned before both teams adopt them.", "No password, controller secret or raw subscription URL appears in ViewModels, screenshots, logs or default exports.", "Default appearance references original tokens; extreme custom accents get explicit readable onAccent tokens.", "Native Start-button takeover and proprietary cloud/phone content require separate capability evidence."]
+}

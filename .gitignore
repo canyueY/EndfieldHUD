@@ -1,0 +1,78 @@
+.DS_Store
+build/
+dist/
+.build/
+*.dSYM/
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+*.dmg
+*.zip
+*.log
+*.trace/
+*.xcresult/
+._*
+
+__pycache__/
+*.pyc
+
+# Build, test and release tooling stays on this Mac. The Windows build packs
+# the game artwork with the Mac packager, so that one script stays public.
+/scripts/*
+!/scripts/package-watch-resources.py
+
+# Local development records; retained on this Mac.
+/Tests/
+/tests/
+/.github/workflows/
+/DEVELOPMENT.md
+/TESTING.md
+/docs/account-api-research.md
+/docs/architecture.md
+/docs/cursor-performance-1.2.0.md
+/docs/design.md
+/docs/finetune-reference.md
+/docs/implementation-roadmap.txt
+/docs/integration-benchmark.json
+/docs/integration-polish.md
+/docs/integration-preservation.md
+/docs/interaction-performance-benchmark.json
+/docs/interaction-performance.md
+/docs/launch-compatibility.md
+/docs/map-data.md
+/docs/map-performance.md
+/docs/performance-1.2.md
+/docs/performance-followup-benchmark.json
+/docs/performance-followup.md
+/docs/performance-parity-benchmark.json
+/docs/performance-parity.md
+/docs/release-1.0.0.md
+/docs/release-1.0.1.md
+/docs/release-1.1.1.md
+/docs/release-1.2.0.md
+/docs/tab-opening-performance-benchmark.json
+/docs/tab-opening-performance.md
+/docs/testing-build.md
+/docs/updates.md
+/docs/watch-motion.md
+/docs/watch-source.md
+/docs/reference/
+
+# Release history is kept locally.
+/CHANGELOG.md
+
+# Windows local build directories and caches
+build-*/
+.visual-audit-build/
+.workbuddy/
+
+# Local Clash bridge runtime state (ports/tokens)
+design/windows-start/runtime/
+
+# Local one-off script
+_rebrand.py

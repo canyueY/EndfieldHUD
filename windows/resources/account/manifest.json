@@ -1,0 +1,77 @@
+{
+  "format": "endfield-account-gauge-assets",
+  "images": [
+    {
+      "bytes": 12000,
+      "contentsCenter": [
+        0.48333333333333334,
+        0,
+        0.03333333333333333,
+        1
+      ],
+      "file": "wallet-back.rgba",
+      "frame": [
+        0,
+        6,
+        168,
+        30
+      ],
+      "gravity": "resize",
+      "height": 50,
+      "name": "wallet-back",
+      "sha256": "553164225aec76006254053f7cd24b7028628110a1b23e2795f42fc01eb91f7f",
+      "width": 60
+    },
+    {
+      "bytes": 12000,
+      "contentsCenter": [
+        0.4666666666666667,
+        0,
+        0.06666666666666667,
+        1
+      ],
+      "file": "wallet-deco.rgba",
+      "frame": [
+        0,
+        6,
+        168,
+        30
+      ],
+      "gravity": "resize",
+      "height": 50,
+      "name": "wallet-deco",
+      "sha256": "0dd747088b0d383da189b1630b134a2665bdbb80b4e7154327babc1bbcbd512c",
+      "width": 60
+    },
+    {
+      "bytes": 12000,
+      "contentsCenter": [
+        0.48333333333333334,
+        0,
+        0.03333333333333333,
+        1
+      ],
+      "file": "wallet-silhouette.rgba",
+      "frame": [
+        0,
+        6,
+        168,
+        30
+      ],
+      "gravity": "resize",
+      "height": 50,
+      "name": "wallet-silhouette",
+      "sha256": "d73ec9f8f56bfcbfdaea7ab041c3489b0289e51e2d962c4888b5eb619ddb35cc",
+      "width": 60
+    }
+  ],
+  "notice": "Original-game wallet sprites, unchanged ownership; prepared by the unchanged Mac gauge artwork code.",
+  "pixelFormat": "premultiplied-RGBA8-sRGB-top-left",
+  "schemaVersion": 1,
+  "sourceCommit": "79bc6651959977d3c6aa89c8faeedb155a15f20d",
+  "sourcePins": {
+    "Resources/WatchSource/Scene/sprites/source-textures/bg_walletbar_1--cfe92272--8572312840272182184.png": "9aac8d0d5eedf04aa3e279cef1496f335113bcbb076c7cbe56c528154fd02220",
+    "Resources/WatchSource/Scene/sprites/source-textures/bg_walletbar_2--cfe92272--7683125525266349835.png": "f243988a5778a6d1e027dc955156c88ca0be93bc79b9401a60f9bd6275f69ea3",
+    "Sources/HUDAccountGauge.swift": "f60869275d5619ccc21397c553bd73628d7ba4bfcb94e9c04ed073730bf6272c"
+  }
+}

@@ -1,0 +1,209 @@
+[
+  [
+    "首次设置",
+    "INITIALIZATION",
+    "选择菜单入口",
+    "Win 键菜单|设置召唤方式|settings.update",
+    "原生开始菜单|恢复系统入口|menu.openNative",
+    "继续|进入首页|@start.home"
+  ],
+  [
+    "开始",
+    "START MENU",
+    "固定应用",
+    "记事本|文本编辑器|app.launch",
+    "画图|图像编辑|app.launch",
+    "资源管理器|文件与文件夹|app.launch",
+    "办公工具|固定文件夹|@pins.folder",
+    "全部应用|浏览应用目录|@apps.all",
+    "最近项目|继续上次工作|@recent.all",
+    "代理状态|规则模式 · 已连接|@network.overview"
+  ],
+  [
+    "全部应用",
+    "APPLICATIONS",
+    "应用目录",
+    "画图|Windows 应用|app.launch",
+    "记事本|Windows 应用|app.launch",
+    "资源管理器|系统工具|app.launch",
+    "终端|开发工具|app.launch",
+    "计算器|实用工具|app.launch",
+    "设置|系统管理|app.launch"
+  ],
+  [
+    "搜索",
+    "SEARCH",
+    "最佳匹配",
+    "记事本|应用 · 文本编辑器|app.launch",
+    "项目记录.txt|文档 · 最近打开|recent.open",
+    "显示设置|系统设置|system.openTool",
+    "系统搜索|查看更多结果|search.openSystem"
+  ],
+  [
+    "办公工具",
+    "PINNED FOLDER",
+    "文件夹内容",
+    "记事本|文本编辑器|app.launch",
+    "计算器|实用工具|app.launch",
+    "重命名文件夹|编辑名称|pin.renameFolder",
+    "导出固定区|保存当前排列|pin.export"
+  ],
+  [
+    "最近项目",
+    "RECENT FILES",
+    "最近打开",
+    "项目记录.txt|今天 09:42 · 文档|recent.open",
+    "布局草图.png|昨天 18:10 · 图片|recent.open",
+    "组件清单.csv|昨天 15:28 · 文档|recent.open",
+    "清空使用记录|仅本菜单记录|recent.clearOwnedHistory"
+  ],
+  [
+    "个人名片",
+    "PERSONAL ID",
+    "个人资料",
+    "账户设置|微软账户|account.openSettings",
+    "切换用户|选择其他账户|session.switchUser",
+    "注销|结束当前会话|session.signOut"
+  ],
+  [
+    "电源",
+    "POWER",
+    "设备操作",
+    "锁定|返回 Windows 锁屏|session.lock",
+    "睡眠|暂停当前会话|power.sleep",
+    "关机|关闭应用并关闭设备|power.shutdown",
+    "重启|关闭应用并重新启动|power.restart"
+  ],
+  [
+    "常用位置",
+    "LOCATIONS",
+    "系统位置",
+    "下载|用户文件夹|system.openLocation",
+    "文档|用户文件夹|system.openLocation",
+    "图片|用户文件夹|system.openLocation",
+    "任务管理器|系统工具|system.openTool",
+    "Windows 设置|系统工具|system.openTool"
+  ],
+  [
+    "工具库",
+    "HUD TOOLS",
+    "腕表模块",
+    "便笺|HUD 模块|hud.openModule",
+    "文件暂存架|HUD 模块|hud.openModule",
+    "剪贴板|HUD 模块|hud.openModule",
+    "音量|HUD 模块|hud.openModule",
+    "工作模式|HUD 模块|hud.openModule",
+    "事件日志|HUD 模块|hud.openModule",
+    "地图|HUD 模块|hud.openModule",
+    "应用快捷方式|HUD 模块|hud.openModule",
+    "当前播放|HUD 模块|hud.openModule",
+    "账号绑定|HUD 模块|hud.openModule",
+    "投影|HUD 模块|hud.openModule",
+    "阅读器|HUD 模块|hud.openModule",
+    "档案库|HUD 模块|hud.openModule",
+    "影像加工|HUD 模块|hud.openModule",
+    "日历|HUD 模块|hud.openModule",
+    "小游戏|HUD 模块|hud.openModule",
+    "系统设置|HUD 模块|hud.openModule",
+    "显示设置|HUD 模块|hud.openModule",
+    "快捷键|HUD 模块|hud.openModule",
+    "关于|HUD 模块|hud.openModule",
+    "存储|HUD 模块|hud.openModule",
+    "活动监视器|HUD 模块|hud.openModule",
+    "电源|HUD 模块|hud.openModule",
+    "个人名片|HUD 模块|hud.openModule"
+  ],
+  [
+    "菜单设置",
+    "PREFERENCES",
+    "外观与输入",
+    "主题|深色 / 浅色|settings.update",
+    "减少动态效果|遵循系统偏好|settings.update",
+    "固定区布局|紧凑 / 标准|settings.update",
+    "系统功能|查看支持情况|@system.capabilities"
+  ],
+  [
+    "系统能力",
+    "CAPABILITIES",
+    "系统委托",
+    "手机连接|由系统应用处理|system.delegate",
+    "云搜索|由 Windows 搜索处理|search.openSystem",
+    "原生开始菜单|打开系统菜单|menu.openNative"
+  ],
+  [
+    "网络概览",
+    "NETWORK",
+    "代理运行状态",
+    "运行配置|桌面配置 A|@network.profiles",
+    "策略组|自动选择 · 32 ms|@network.proxies",
+    "规则|规则模式|@network.rules",
+    "活动连接|18 个连接|@network.connections",
+    "运行日志|最近事件|@network.logs",
+    "网络设置|DNS / TUN / 端口|@network.settings",
+    "内核管理|诊断与恢复|@network.recovery"
+  ],
+  [
+    "配置与订阅",
+    "PROFILES",
+    "配置库",
+    "桌面配置 A|正在使用 · 本地 YAML|proxy.applyProfile",
+    "移动配置 B|待启用 · 订阅|proxy.applyProfile",
+    "导入配置|选择文件或订阅|proxy.importProfile",
+    "刷新订阅|获取新版本|proxy.updateProfile"
+  ],
+  [
+    "策略组与节点",
+    "PROXY GROUPS",
+    "节点选择",
+    "自动选择|当前策略组|proxy.testDelay",
+    "节点 A|32 ms · 当前节点|proxy.selectNode",
+    "节点 B|48 ms · 可选|proxy.selectNode",
+    "节点 C|超时 · 上次测试|proxy.testDelay"
+  ],
+  [
+    "规则与覆写",
+    "RULE SETS",
+    "匹配顺序",
+    "本地域名|DOMAIN-SUFFIX · DIRECT|proxy.updateOverrides",
+    "媒体服务|RULE-SET · MEDIA|proxy.updateOverrides",
+    "默认策略|MATCH · PROXY|proxy.updateOverrides",
+    "运行模式|Rule / Global / Direct|proxy.setMode"
+  ],
+  [
+    "活动连接",
+    "CONNECTIONS",
+    "连接列表",
+    "updates.example|TCP · DIRECT · 24 KB|proxy.closeConnection",
+    "assets.example|HTTPS · 节点 A · 420 KB|proxy.closeConnection",
+    "media.example|UDP · 节点 B · 2.1 MB|proxy.closeConnection"
+  ],
+  [
+    "运行日志",
+    "EVENT LOG",
+    "近期事件",
+    "10:12:04|INFO · 配置载入完成",
+    "10:12:05|INFO · 控制器已连接",
+    "10:13:18|WARN · 节点 C 测试超时",
+    "清空显示|清理本次日志|proxy.clearLog"
+  ],
+  [
+    "网络设置",
+    "NETWORK SETTINGS",
+    "网络接入",
+    "系统代理|关闭|proxy.setSystemProxy",
+    "TUN 模式|关闭 · 需要授权|proxy.setTun",
+    "DNS|配置解析器|proxy.updateOverrides",
+    "监听端口|本机回环地址|proxy.updateOverrides",
+    "连接已有控制器|附着模式|proxy.connectController"
+  ],
+  [
+    "内核与恢复",
+    "CORE RECOVERY",
+    "内核控制",
+    "启动内核|托管模式|proxy.startCore",
+    "停止内核|断开托管连接|proxy.stopCore",
+    "更新内核|检查可用版本|proxy.updateCore",
+    "回退内核|上个已验证版本|proxy.rollbackCore",
+    "恢复网络|还原本菜单持有的设置|proxy.restoreOwnedNetwork"
+  ]
+]

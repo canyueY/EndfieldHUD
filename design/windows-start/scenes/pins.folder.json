@@ -1,0 +1,49 @@
+{
+  "id": "pins.folder",
+  "title": "办公工具",
+  "subtitle": "PINNED FOLDER",
+  "section": "文件夹内容",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "tiles",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "pins.folder.0",
+      "component": "PinnedAppTile",
+      "label": "记事本",
+      "value": "文本编辑器",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "pins.folder.1",
+      "component": "PinnedAppTile",
+      "label": "计算器",
+      "value": "实用工具",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "pins.folder.2",
+      "component": "PinnedAppTile",
+      "label": "重命名文件夹",
+      "value": "编辑名称",
+      "action": "pin.renameFolder",
+      "target": null
+    },
+    {
+      "id": "pins.folder.3",
+      "component": "PinnedAppTile",
+      "label": "导出固定区",
+      "value": "保存当前排列",
+      "action": "pin.export",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

@@ -1,0 +1,49 @@
+{
+  "id": "search.results",
+  "title": "搜索",
+  "subtitle": "SEARCH",
+  "section": "最佳匹配",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "search.results.0",
+      "component": "SearchResultRow",
+      "label": "记事本",
+      "value": "应用 · 文本编辑器",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "search.results.1",
+      "component": "SearchResultRow",
+      "label": "项目记录.txt",
+      "value": "文档 · 最近打开",
+      "action": "recent.open",
+      "target": null
+    },
+    {
+      "id": "search.results.2",
+      "component": "SearchResultRow",
+      "label": "显示设置",
+      "value": "系统设置",
+      "action": "system.openTool",
+      "target": null
+    },
+    {
+      "id": "search.results.3",
+      "component": "SearchResultRow",
+      "label": "系统搜索",
+      "value": "查看更多结果",
+      "action": "search.openSystem",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

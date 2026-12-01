@@ -1,0 +1,73 @@
+{
+  "id": "start.home",
+  "title": "开始",
+  "subtitle": "START MENU",
+  "section": "固定应用",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "tiles",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "start.home.0",
+      "component": "PinnedAppTile",
+      "label": "记事本",
+      "value": "文本编辑器",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "start.home.1",
+      "component": "PinnedAppTile",
+      "label": "画图",
+      "value": "图像编辑",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "start.home.2",
+      "component": "PinnedAppTile",
+      "label": "资源管理器",
+      "value": "文件与文件夹",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "start.home.3",
+      "component": "PinnedFolderTile",
+      "label": "办公工具",
+      "value": "固定文件夹",
+      "action": "screen.navigate",
+      "target": "pins.folder"
+    },
+    {
+      "id": "start.home.4",
+      "component": "AppListRow",
+      "label": "全部应用",
+      "value": "浏览应用目录",
+      "action": "screen.navigate",
+      "target": "apps.all"
+    },
+    {
+      "id": "start.home.5",
+      "component": "RecentDocumentCard",
+      "label": "最近项目",
+      "value": "继续上次工作",
+      "action": "screen.navigate",
+      "target": "recent.all"
+    },
+    {
+      "id": "start.home.6",
+      "component": "ProxyStatusCapsule",
+      "label": "代理状态",
+      "value": "规则模式 · 已连接",
+      "action": "screen.navigate",
+      "target": "network.overview"
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

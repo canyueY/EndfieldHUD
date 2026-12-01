@@ -1,0 +1,41 @@
+{
+  "id": "system.capabilities",
+  "title": "系统能力",
+  "subtitle": "CAPABILITIES",
+  "section": "系统委托",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "system.capabilities.0",
+      "component": "CapabilityCard",
+      "label": "手机连接",
+      "value": "由系统应用处理",
+      "action": "system.delegate",
+      "target": null
+    },
+    {
+      "id": "system.capabilities.1",
+      "component": "CapabilityCard",
+      "label": "云搜索",
+      "value": "由 Windows 搜索处理",
+      "action": "search.openSystem",
+      "target": null
+    },
+    {
+      "id": "system.capabilities.2",
+      "component": "CapabilityCard",
+      "label": "原生开始菜单",
+      "value": "打开系统菜单",
+      "action": "menu.openNative",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

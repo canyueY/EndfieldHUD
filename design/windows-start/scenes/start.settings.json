@@ -1,0 +1,49 @@
+{
+  "id": "start.settings",
+  "title": "菜单设置",
+  "subtitle": "PREFERENCES",
+  "section": "外观与输入",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "start.settings.0",
+      "component": "AppListRow",
+      "label": "主题",
+      "value": "深色 / 浅色",
+      "action": "settings.update",
+      "target": null
+    },
+    {
+      "id": "start.settings.1",
+      "component": "AppListRow",
+      "label": "减少动态效果",
+      "value": "遵循系统偏好",
+      "action": "settings.update",
+      "target": null
+    },
+    {
+      "id": "start.settings.2",
+      "component": "AppListRow",
+      "label": "固定区布局",
+      "value": "紧凑 / 标准",
+      "action": "settings.update",
+      "target": null
+    },
+    {
+      "id": "start.settings.3",
+      "component": "AppListRow",
+      "label": "系统功能",
+      "value": "查看支持情况",
+      "action": "screen.navigate",
+      "target": "system.capabilities"
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

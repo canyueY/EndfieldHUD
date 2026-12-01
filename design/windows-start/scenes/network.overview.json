@@ -1,0 +1,73 @@
+{
+  "id": "network.overview",
+  "title": "网络概览",
+  "subtitle": "NETWORK",
+  "section": "代理运行状态",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "network.overview.0",
+      "component": "ProxyGroupCard",
+      "label": "运行配置",
+      "value": "桌面配置 A",
+      "action": "screen.navigate",
+      "target": "network.profiles"
+    },
+    {
+      "id": "network.overview.1",
+      "component": "ProxyGroupCard",
+      "label": "策略组",
+      "value": "自动选择 · 32 ms",
+      "action": "screen.navigate",
+      "target": "network.proxies"
+    },
+    {
+      "id": "network.overview.2",
+      "component": "ProxyGroupCard",
+      "label": "规则",
+      "value": "规则模式",
+      "action": "screen.navigate",
+      "target": "network.rules"
+    },
+    {
+      "id": "network.overview.3",
+      "component": "ProxyGroupCard",
+      "label": "活动连接",
+      "value": "18 个连接",
+      "action": "screen.navigate",
+      "target": "network.connections"
+    },
+    {
+      "id": "network.overview.4",
+      "component": "ProxyGroupCard",
+      "label": "运行日志",
+      "value": "最近事件",
+      "action": "screen.navigate",
+      "target": "network.logs"
+    },
+    {
+      "id": "network.overview.5",
+      "component": "ProxyGroupCard",
+      "label": "网络设置",
+      "value": "DNS / TUN / 端口",
+      "action": "screen.navigate",
+      "target": "network.settings"
+    },
+    {
+      "id": "network.overview.6",
+      "component": "ProxyGroupCard",
+      "label": "内核管理",
+      "value": "诊断与恢复",
+      "action": "screen.navigate",
+      "target": "network.recovery"
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

@@ -1,0 +1,49 @@
+{
+  "id": "system.power",
+  "title": "电源",
+  "subtitle": "POWER",
+  "section": "设备操作",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "system.power.0",
+      "component": "PowerActionSheet",
+      "label": "锁定",
+      "value": "返回 Windows 锁屏",
+      "action": "session.lock",
+      "target": null
+    },
+    {
+      "id": "system.power.1",
+      "component": "PowerActionSheet",
+      "label": "睡眠",
+      "value": "暂停当前会话",
+      "action": "power.sleep",
+      "target": null
+    },
+    {
+      "id": "system.power.2",
+      "component": "PowerActionSheet",
+      "label": "关机",
+      "value": "关闭应用并关闭设备",
+      "action": "power.shutdown",
+      "target": null
+    },
+    {
+      "id": "system.power.3",
+      "component": "PowerActionSheet",
+      "label": "重启",
+      "value": "关闭应用并重新启动",
+      "action": "power.restart",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

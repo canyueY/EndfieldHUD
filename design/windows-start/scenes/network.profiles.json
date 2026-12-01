@@ -1,0 +1,49 @@
+{
+  "id": "network.profiles",
+  "title": "配置与订阅",
+  "subtitle": "PROFILES",
+  "section": "配置库",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "network.profiles.0",
+      "component": "ProfileCard",
+      "label": "桌面配置 A",
+      "value": "正在使用 · 本地 YAML",
+      "action": "proxy.applyProfile",
+      "target": null
+    },
+    {
+      "id": "network.profiles.1",
+      "component": "ProfileCard",
+      "label": "移动配置 B",
+      "value": "待启用 · 订阅",
+      "action": "proxy.applyProfile",
+      "target": null
+    },
+    {
+      "id": "network.profiles.2",
+      "component": "ProfileCard",
+      "label": "导入配置",
+      "value": "选择文件或订阅",
+      "action": "proxy.importProfile",
+      "target": null
+    },
+    {
+      "id": "network.profiles.3",
+      "component": "ProfileCard",
+      "label": "刷新订阅",
+      "value": "获取新版本",
+      "action": "proxy.updateProfile",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

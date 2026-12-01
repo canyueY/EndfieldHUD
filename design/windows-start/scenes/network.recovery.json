@@ -1,0 +1,57 @@
+{
+  "id": "network.recovery",
+  "title": "内核与恢复",
+  "subtitle": "CORE RECOVERY",
+  "section": "内核控制",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "network.recovery.0",
+      "component": "RestoreBanner",
+      "label": "启动内核",
+      "value": "托管模式",
+      "action": "proxy.startCore",
+      "target": null
+    },
+    {
+      "id": "network.recovery.1",
+      "component": "RestoreBanner",
+      "label": "停止内核",
+      "value": "断开托管连接",
+      "action": "proxy.stopCore",
+      "target": null
+    },
+    {
+      "id": "network.recovery.2",
+      "component": "RestoreBanner",
+      "label": "更新内核",
+      "value": "检查可用版本",
+      "action": "proxy.updateCore",
+      "target": null
+    },
+    {
+      "id": "network.recovery.3",
+      "component": "RestoreBanner",
+      "label": "回退内核",
+      "value": "上个已验证版本",
+      "action": "proxy.rollbackCore",
+      "target": null
+    },
+    {
+      "id": "network.recovery.4",
+      "component": "RestoreBanner",
+      "label": "恢复网络",
+      "value": "还原本菜单持有的设置",
+      "action": "proxy.restoreOwnedNetwork",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

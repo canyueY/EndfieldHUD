@@ -1,0 +1,178 @@
+{
+  "mock": true,
+  "anchors": {
+    "navigation:quit": {
+      "node": "quitAction",
+      "screenId": "system.power",
+      "actions": [
+        "session.lock",
+        "power.sleep",
+        "power.shutdown",
+        "power.restart"
+      ]
+    },
+    "navigation:profile": {
+      "nodes": [
+        "profileCardRoot",
+        "profileCardButtons"
+      ],
+      "screenId": "system.account",
+      "actions": [
+        "account.openSettings",
+        "session.switchUser",
+        "session.signOut"
+      ],
+      "identityAnchor": "profile.detail.topRight"
+    }
+  },
+  "session": {
+    "displayName": "林澈",
+    "accountType": "microsoft",
+    "email": "lin.chen@example.com",
+    "avatarResourceId": null
+  },
+  "capabilities": {
+    "power.sleep": {
+      "enabled": true,
+      "unavailableReason": "此设备未提供睡眠状态"
+    }
+  },
+  "states": {
+    "apps.all": [
+      [
+        "longName",
+        "应用名称很长时保留完整的可访问名称，显示省略号"
+      ],
+      [
+        "missingIcon",
+        "未提供图标 · 使用应用占位符"
+      ],
+      [
+        "brokenLink",
+        "快捷方式目标已移动 · 打开文件位置"
+      ],
+      [
+        "largeLibrary",
+        "应用目录 · 1,024 个项目"
+      ]
+    ],
+    "recent.all": [
+      [
+        "empty",
+        "还没有最近打开的项目"
+      ]
+    ],
+    "search.results": [
+      [
+        "empty",
+        "没有匹配结果"
+      ],
+      [
+        "indexUnavailable",
+        "搜索索引尚未就绪 · 打开系统搜索"
+      ],
+      [
+        "permissionDenied",
+        "此位置需要访问权限"
+      ],
+      [
+        "composing",
+        "正在输入 · 确认候选词后搜索"
+      ],
+      [
+        "elevation",
+        "等待 Windows 管理员确认"
+      ]
+    ],
+    "system.capabilities": [
+      [
+        "unsupported",
+        "手机连接尚未安装"
+      ],
+      [
+        "networkUnavailable",
+        "此设备未提供联网信息"
+      ]
+    ],
+    "system.power": [
+      [
+        "unsupported",
+        "睡眠不可用 · 此设备未提供睡眠状态"
+      ]
+    ],
+    "network.overview": [
+      [
+        "controllerUnavailable",
+        "无法连接控制器 · 检查地址和端口"
+      ],
+      [
+        "controllerUnauthorized",
+        "控制器鉴权失败 · 更新凭据"
+      ],
+      [
+        "coreExited",
+        "内核离线 · 打开内核管理"
+      ]
+    ],
+    "network.profiles": [
+      [
+        "empty",
+        "尚未导入配置"
+      ],
+      [
+        "loading",
+        "正在导入配置…"
+      ],
+      [
+        "invalidConfig",
+        "验证失败 · 检查配置格式"
+      ],
+      [
+        "stale",
+        "订阅已失效 · 刷新订阅"
+      ],
+      [
+        "notProvided",
+        "订阅服务未提供流量信息"
+      ]
+    ],
+    "network.proxies": [
+      [
+        "notTested",
+        "延迟未测试"
+      ],
+      [
+        "timeout",
+        "延迟测试超时"
+      ],
+      [
+        "empty",
+        "策略组中没有节点"
+      ]
+    ],
+    "network.settings": [
+      [
+        "portConflict",
+        "端口已被占用 · 更改监听端口"
+      ],
+      [
+        "permissionDenied",
+        "TUN 未获授权"
+      ],
+      [
+        "tunFailure",
+        "TUN 接口初始化失败"
+      ],
+      [
+        "externalOwnership",
+        "系统代理已由其他客户端接管"
+      ]
+    ],
+    "network.recovery": [
+      [
+        "restored",
+        "配置应用失败 · 已恢复上一次可用配置"
+      ]
+    ]
+  }
+}

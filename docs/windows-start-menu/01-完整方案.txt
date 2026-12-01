@@ -1,0 +1,168 @@
+终末地风格 Windows 开始菜单完整改造方案
+版本：方案 v1；日期：2026-11-20；状态：设计与实施任务定义，尚未实施产品改造。
+
+一、产品目标与验收口径
+
+把当前 EndfieldHUD 的腕表式外壳、机械展开、透视层次、切角面板、字体、图标和动效系统，复用为 Windows 开始菜单。默认提供：按单独 Win 键召唤、应用启动与管理、固定分组、搜索、最近项目、账户与电源、系统入口、原 HUD 工具，以及内置 Clash 配置和代理控制。
+
+首个兼容基线是本机 Windows 11 25H2 x64，26200.9974。其他 Windows 11 版本分别进入兼容矩阵；Windows 10、ARM64 不自动算作已支持。
+
+“功能完整”必须分三类逐项登记：
+1. native：在自绘菜单内完成，具备真实数据和真实操作。
+2. delegate：通过 Windows 正规入口完成，点击后确实到达目标，标明由系统处理。
+3. unavailable：当前系统、权限、策略或接口不支持，显示原因与可用替代入口。
+原生开始菜单的微软云推荐排序、企业推荐内容、Phone Link 私有内嵌视图等，不承诺逐像素或逐条数据复制。它们必须有能力探测和系统委托入口；若产品要求这些内容也完全内嵌，则相应接口研究是发布前的独立阻塞项，不能用假卡片验收。
+
+本方案的目标对象是“开始菜单”。任务栏、通知中心、Widgets、资源管理器和整个 Explorer 桌面外壳不在整套替换范围；可提供功能入口。原 Win+X 菜单保留，同时可在自绘菜单里提供同类系统工具导航。
+
+二、本次项目检查形成的复用依据
+
+已识别 24 个模块：便笺、文件暂存架、剪贴板、音量、工作模式、事件日志、地图、应用快捷方式、当前播放、账号绑定、投影、阅读器、档案库、影像加工、日历、小游戏、系统设置、显示设置、快捷键、关于、存储、活动监视器、电源、个人名片。
+
+2026-11-20 实际构建与检查结果：
+• 18 组已有控件、图层、动效和模块页面测试通过；其中共用组件测试比对 641 个参考状态，另有 148 个生成状态没有 oracle 对照，部分文字测量采用估计。
+• 这证明已有模型与参考数据的一致性，不等于全部页面已在当前机器上完成截图验收。
+• MSVC 19.40 构建 watch_session_preview 失败，首个错误位于 windows/modules/reader_state.cpp:27。原始共享成员声明 gate/detailGate 在该工具链下产生 C2143/C2059，后续错误多数为级联；修复后仍需重新验证整机和资源包。
+• 当前检查构建未配置 Mac 导出的完整运行时输入；运行时资源交付完整性需在可运行包阶段再核对。
+• 已用真实 C++ 组件库复现：自定义 accent=#111111 时主按钮文字与主色停靠点对比度 1:1；Popover 高 369、锚点 y=250 时，在 590×510 画布中落到 y=288，底边为 657。
+• 输入框默认占位色对字段底色的理论对比度约 3.76:1；副标签对固定浅色板约 3.50:1，列为可读性改善项，最终仍需按实际渲染核查。
+
+三、直接复用、适配和新增
+
+直接复用：windows/modules/hud_design_* 的令牌、文字、切角、按钮、开关、滑块、下拉框、页签、菜单、输入框、卡片、滚动区、确认条、Toast、重排和隐私遮挡；windows/native 的 D3D11/DirectWrite 渲染、字体与投影文本输入；现有图标服务、资源清单与 SHA-256 校验；既有模块生命周期和异步执行器。
+
+适配复用：app_shortcut 的 exe/lnk/AUMID 检查与启动链；settings 的主题、语言、减少动态效果；profile 的名片与头像呈现；work_mode、volume、now_playing、calendar、telemetry 作为可选桌面工具入口。现有“电源”模块主要是充电/电池展示，系统关机、注销等必须新增独立 SessionPowerService，不能把模块名称当成已有能力。
+
+新增：StartMenuHost、StartHomeCanvas、AppCatalog、PinStore、SearchBroker、RecentProvider、SystemActionService、StartActivationBroker、FocusNavigator、ProxyBroker、ProxyCoreSupervisor、代理配置仓库和对应页面。
+
+需要调整的既有耦合：当前 Notes 同时承担模块选择与文本服务，不应成为“开始菜单必须加载便笺素材才可启动”的前提。Grok 将导航与 TSF 服务提升到宿主；原模块作为扩展挂载。主菜单可在游戏地图、小游戏或其他可选素材缺失时继续工作。
+
+四、功能覆盖矩阵
+
+F01 召唤和关闭：单独左/右 Win；再次按下切换；Ctrl+Esc 可配置；托盘与自定义任务栏按钮；Esc 分层退出；点外部关闭；输入焦点恢复；多显示器与全屏应用策略。Win+E/R/D/L/Tab/X/方向键及其他组合保持原行为。
+
+F02 原开始按钮：单独列为兼容层。先交付独立任务栏入口和 Win 键路径，再验证对原开始按钮单击、触摸、辅助功能 Invoke 的接管。没有证实稳定的公开 API 前，不将“覆盖屏幕坐标”或杀死 StartMenuExperienceHost 当成正式方案。若目标要求原按钮也完全替换，必须通过本条才能称为替代模式完成；不通过时明确显示兼容模式并保留原菜单。
+
+F03 全部应用：合并用户/公共开始菜单快捷方式、Shell AppsFolder 和已注册包应用；保留 exe/lnk/AUMID/安装类型与稳定 ID；异步提取真实应用图标；去重；最近新增；字母、网格、类别视图；安装卸载变化通知；坏快捷方式可修复或移除；不能通过仅扫描 exe 宣称覆盖全部应用。
+
+F04 固定区：应用、文件、文件夹、网站、系统工具；添加/取消、重排、分页、拖拽分组、文件夹重命名/展开、键盘移动；本地持久化、导出导入。先独立维护固定区数据；系统开始菜单原始布局的自动导入需验证可用数据源，不能直接改写私有固定数据库。
+
+F05 应用操作：启动、可用时新开窗口、管理员运行、打开文件位置、应用设置、卸载入口、固定到本菜单、真实最近文件。任意第三方应用“固定到任务栏”优先委托系统交互；不能把仅支持请求固定当前程序的 API 当成通用能力。
+
+F06 搜索：输入即搜；应用、设置、文件/文件夹、网站/网页搜索、命令、原 HUD 工具分类；中文拼音与首字母用于本地应用名匹配；Windows Search 索引查询用于文件；当前查询有 generation ID，过期结果不可覆盖新结果；索引不可用时保留应用搜索和打开系统搜索入口；绝不在 UI 线程遍历全盘。网页检索默认用浏览器打开用户选定搜索引擎；微软独有摘要、语义/云结果由能力适配或原生搜索承接。
+
+F07 推荐/最近：最近使用应用、近期新增、频繁使用、本地最近文件；解释数据来源；移除单条、关闭记录、清空自有记录。读取系统最近项目时尊重系统策略；“从本菜单隐藏”与“删除文件”严格分开。Jump List 的 Recent/Frequent 可经 AppID 与公开接口探测；自定义任务与应用私有推荐不保证完整枚举。
+
+F08 账户：真实 Windows 当前用户、头像、账户设置、锁定、注销、切换用户；保持与游戏账号绑定和个人名片的身份类型区分；多账户与权限受限状态有真实能力判断。
+
+F09 电源：关机、重启、睡眠、休眠（可用时）、高级启动/更新电源动作（系统支持时）；系统政策、待更新和权限决定可用项。只触发真实系统动作；关机/重启等具备取消与明确反馈，不伪造“更新并关机”标志。
+
+F10 常用位置/系统工具：设置、资源管理器、此电脑、用户目录、下载、文档、图片、音乐、视频、网络、控制面板、任务管理器、终端、运行、磁盘管理等。普通用户入口按系统能力开放，需要授权的操作交给系统 UI。
+
+F11 个性化：深浅主题、强调色、菜单显示器、左侧/居中对齐、缩放、密度、固定/推荐显示、分组、工具快捷入口、自动启动、减少动态效果、透明效果和键盘导航选项。高对比度/减少动态效果有独立可用方案，默认样式继承原项目。
+
+F12 云与手机等可选能力：Phone Link、OneDrive/企业推荐、组织链接、微软账户服务、Copilot/系统搜索附加功能等，建立 CapabilityRegistry。公开接口可做时实现适配；否则提供系统入口与原因。手机内容不会通过读取其他程序私有数据库复制。F01—F12 在目标机器当前实际出现的项目上逐项走查；新增系统功能不能被“v1 功能表”永久排除。
+
+F13 原 HUD 扩展：原有 24 模块保留在“工具”导航；不强迫用户在启动应用前经过工具页或每日开机日志。便笺、剪贴板、音量等可配置为首页快捷入口，复杂工具打开对应完整页面。
+
+五、界面与风格方案
+
+视觉原则：沿用原腕表布局、外壳几何、中心层次、左右模块导航、机械运动、工业标识、切角灰色板和黄/黑主次关系。普通应用图标使用其真实标识；新系统和代理图标以同一描边、切角、光学尺寸绘制。
+
+页面层次：
+S00 首次配置与恢复入口；S01 开始首页；S02 全部应用；S03 搜索结果；S04 固定文件夹；S05 最近项目；S06 账户与会话；S07 电源；S08 常用位置/系统工具；S09 原 HUD 工具库；S10 菜单设置；S11 系统委托与能力说明。
+N01 网络概览；N02 配置/订阅；N03 策略组与节点；N04 规则与覆写；N05 连接；N06 日志；N07 DNS/TUN/端口；N08 内核与恢复。
+
+首页是启动优先的轻量页面：搜索入口、固定应用、最近项目、账户/电源，以及紧凑代理状态。全部应用、搜索和代理详情切换到独立内容页。布局使用现有逻辑画布体系；目前子页基准为 590×510。首页可以制定紧凑标题，但字体、材质、切角和运动必须取自现有令牌。不同屏幕通过密度、折叠、滚动与布局变体适配，不能把所有控件统一缩小到难以阅读。
+
+新增视觉件：SearchField、PinnedAppTile、PinnedFolderTile、AppListRow、AlphabetIndex、SearchResultRow、RecentDocumentCard、AccountSessionCard、PowerActionSheet、SystemLocationTile、CapabilityCard、ProxyStatusCapsule、ProfileCard、ProxyGroupCard、NodeRow、LatencyBadge、TrafficReadout、ConnectionRow、RuleRow、ConfigDiffSheet、RestoreBanner。
+
+每个可交互件都交付 normal/hover/pressed/focus/selected/disabled，以及适用的 loading/empty/error/offline/stale/dragging/drop-target 状态。键盘焦点是独立状态，不能用悬停替代；代理连接中和节点超时不能只靠颜色区分。
+
+以现有 token 源文件为唯一基线：默认 accent 配置 FAD41F 实际映射 authoredYellow FFFA00 等固定停靠点，不能随手换成相似黄。现有字号、行高、tracking、阴影、层级与缓动全部导出为可读 design-tokens.json。新增值走扩展命名空间，不覆盖旧值。
+
+动效原样复用现有曲线和时长；新增页面遵从相同入场/离场/擦除/剪切逻辑。打开默认直接出现可用首页，机械展开并行完成。文字编辑、拖拽及密集列表导航时冻结影响命中的透视运动。减少动态效果时立即切页或短淡入，保持所有反馈信息。
+
+六、Clash 配置与代理系统
+
+采用 ProxyProvider 抽象，交付两种模式：
+A. 连接已有 Clash-compatible controller：用户填写本地 API 地址与密钥，探测版本/能力；不直接读取第三方客户端的私有文件或接管其进程。旧内核不具备的特性按能力关闭。本次窗口清单存在 Clash for Windows，因此此路径有实际迁移价值，但不预设其控制端口或密钥。
+B. 托管内核：固定版本 mihomo 独立进程；支持无外部客户端运行。菜单进程关闭和内核是否继续运行由明确策略决定。普通菜单保持用户权限，TUN/服务安装通过独立提权服务处理；UI 崩溃不应导致系统永久失去网络。
+
+完整管理功能：导入本地 YAML/订阅 URL、配置切换、定时更新与手动更新、订阅有效期/流量（仅上游实际提供时）、策略组和节点选择、延迟测试、Rule/Global/Direct、系统代理、TUN、DNS、规则集、覆写、连接详情/关闭、流量、日志、内核启停/升级/回退、故障恢复。
+
+配置分四层：原始配置/订阅快照 → 用户覆写 → 受管运行字段 → effective.yaml。原始文件不因切换模式被破坏。受管字段包括 controller 地址/secret/端口与相关服务参数；冲突显示差异。所有修改：解析与字段验证 → 固定内核的配置校验 → 暂存 → 应用 → 读回实际状态 → 失败回滚上一份已验证配置。
+
+托管 controller 仅绑定 loopback，生成每安装独立随机密钥。订阅 URL 与密钥放 Windows 凭据保护存储，UI、日志、截图与导出默认脱敏；导出敏感信息必须由用户明确选择。UI 从本地 Broker 读取快照，不直连任意远程控制器；高级远程连接单独设置鉴权和 TLS。
+
+系统代理和 TUN 是不同开关，状态分别以 OS 与内核读回为准。更改系统代理前记录先前 Proxy/PAC/自动检测状态；建立拥有权记录。恢复时只还原仍由本程序拥有且未被其他程序改写的字段，绝不覆盖用户之后的修改。已有客户端与内置内核端口冲突、双重系统代理、VPN/虚拟网卡冲突必须可诊断。无效订阅、端口占用、UAC 取消、内核退出、网络中断都有可恢复状态。
+
+网络图表默认仅在页面可见时更新；隐藏菜单停止绘图和 UI 订阅，订阅更新任务与可选内核后台行为独立。测试延迟使用用户可配置 URL，并区分超时、不可达与未测试。
+
+七、技术分层与双方接口
+
+StartMenuHost（沿用 C++20、Win32、D3D11、DirectWrite、TSF/UIA）
+  ├─ Theme/Layout/Motion/AssetRenderer：消费 Astra 的资源与规格
+  ├─ StartMenuState + FocusNavigator：页面、焦点、输入、拖拽、命中
+  ├─ AppCatalog / SearchBroker / PinStore / RecentProvider / SystemActionService
+  ├─ CapabilityRegistry / NativeStartFallback
+  └─ ProxyBroker → controller 或 ProxyCoreSupervisor → 可选提权服务
+
+renderer 与 Windows/代理服务之间只传 typed ViewModel、Action 和 ActionResult。每条操作有 requestId；异步搜索、图标和代理请求有 generation/revision；界面禁止直接执行系统命令、修改注册表、拉取订阅或持有明文密钥。Grok 拥有真实状态与命令执行，Astra 的原型和截图统一使用可识别的 mock fixture。
+
+资源契约：每个组件有稳定 id、资源相对路径、逻辑尺寸、pivot、可伸缩边界、hit shape、状态名、令牌引用、动效时间线、许可/来源与 SHA-256。屏幕结构用有版本的 scene/layout 描述或原生 view 代码实现，由 Grok 选择适配当前渲染器；scene.json 只是新增交换格式提案，不假定当前引擎可直接加载。Astra 提供 SVG 路径和拆层素材，Grok 负责可确定性的转换与打包，不让图片生成模型生成文字、应用品牌图标或动态数值。
+
+输入契约：键盘 Tab/Shift+Tab、方向键、Home/End、PageUp/Down、Enter、Space、菜单键/Shift+F10 与 Esc 全路径；输入法组合中禁止提前提交查询或误关闭菜单；焦点框与 UIA focus 同步。矩阵投影后的 hit shape 与显示范围一致，弹层越界要翻转、限高、滚动并钳制位置。
+
+Win 键接管先做独立 PoC：专用输入线程中的状态机识别单独 Win 与组合键，回调只投递事件；处理左右键、长按、自动重复、注入标记、锁屏、RDP 和 Explorer 重启。公开文档指出低级钩子超时可被系统静默移除，因此低级钩子不可兼任索引、渲染或网络工作。失败时原菜单仍可用，并提供“打开系统开始菜单”和退出接管入口。
+
+八、分工与工作顺序
+
+阶段 P0：冻结现有视觉基线与修复构建。Grok 修复工具链错误、核对运行资源、拆出最小 StartMenuHost 与激活 PoC；Astra 导出现有令牌、基准页面和运动参考，形成样式复用表。退出条件：可运行宿主、Win 组合键验证清单、参考资源可重建。
+
+阶段 P1：冻结接口与设计母版。Grok 给出 ViewModel/Action schema、能力枚举、真实应用样本和错误类型；Astra 完成 S01/S02/S03/N01 四张关键母版及组件状态板。退出条件：590×510 逻辑基准可读、黑/白主题和焦点状态齐全、资源命名和 schema 校验通过。
+
+阶段 P2：主菜单纵向闭环。Astra 扩展全部 Start 画面；Grok 接入应用目录、固定/分组、搜索、最近项目、会话与电源。首个里程碑必须能从 Win 键进入、搜索真实应用、启动并回到桌面，重启后固定区保留。
+
+阶段 P3：代理纵向闭环。Astra 交付 N01—N08 全状态；Grok 先接已有 controller，后接托管内核、配置事务、系统代理拥有权和可选 TUN 服务。退出条件：配置切换与节点选择真实生效，坏配置回退，端口冲突和内核崩溃可恢复。
+
+阶段 P4：扩展与系统完整性。原 24 模块、应用右键操作、系统委托、手机/云入口、多显示器、触摸、混合 DPI、完整 UIA 与键盘导航；原开始按钮接管若纳入最终目标，在此通过独立兼容门槛。
+
+阶段 P5：视觉对齐与发布。Astra 对照基线修正字体、切角、间距、光学图标与动效；Grok 提供自动截图、真实操作回放、性能和恢复证据，完成安装/卸载/更新。每阶段从 mock → 接口测试 → 真实机器 → 视觉回归推进，静态效果图不可作为功能通过证据。
+
+不要同时让两人修改同一个生产文件：Astra 负责 design/windows-start/ 规格与资源；Grok 负责 windows/ 实现与资源编译链；共享 contracts/ 由 Grok 定结构、Astra review 后冻结，破坏性调整升版本并附迁移说明。
+
+九、验收门槛（目标值，不是当前测量结果）
+
+视觉：基准截图对照原项目；深/浅/自定义极深极浅主题；所有状态；1080p/1440p/4K 与 100/125/150/200% 缩放；1366×768 最小适配；宽窄窗口/任务栏/工作区变化；三种以上长文本语言；安装图标不能失真；文字、边缘、弹层和焦点无裁剪。
+
+功能：F01—F13 与 N01—N08 各条登记 implemented/delegated/unavailable 和证据；系统支持但实现缺失的功能不可用 unavailable 掩盖。测试 Win32/UWP/MSIX/PWA/lnk、卸载与迁移、失效路径、1000+ 应用、10k+ 搜索结果限流/虚拟化、文件权限拒绝、搜索服务停止、断网和进程重启。
+
+交互：Win 键与组合键；完整键盘和屏幕阅读器；中文 IME；鼠标/触摸；前台焦点正确恢复；弹层逃逸；拖放跨显示器；睡眠/唤醒、RDP、Explorer 重启、游戏全屏与 UAC 桌面不抢输入。
+
+代理：已有客户端共存；两种内核模式；无权限；坏 YAML；无效订阅；端口冲突；controller 401/失联；延迟超时；内核崩溃；TUN 服务失败；DNS 异常；系统代理被他人更改；升级失败回退；菜单关闭仍按设定保留或停止内核；卸载不遗留本程序拥有的代理/TUN 设置。
+
+性能预算：在固定验收机器与数据集上，常驻热打开首个可操作画面 P95≤150ms；1000 应用本地查询首批 P95≤100ms；索引文件结果首批目标≤500ms，超时可取消；60Hz 下交互帧 CPU+GPU 预算≤16.7ms；隐藏菜单 0 渲染帧；UI 进程隐藏空闲 CPU 目标<0.5%（按整机逻辑核归一、60s 采样，排除明确后台任务）；托管代理进程单独计量。不以虚构数字验收。
+
+十、交付清单与发布要求
+
+Astra：风格基线、组件状态板、20 个主流程页面、布局与动效规格、拆层 SVG/PNG、字体规则、1x/2x/3x/4x 导出、完整 mock fixtures、可交互视觉原型、截图对照与资源清单。页面数不等于状态数；每个页面按数据和错误场景展开。
+Grok：可构建源码、实际 Windows/代理适配器、托管内核与服务、数据迁移、资源转换工具、真实 UIA/IME/键盘支持、自动测试与截图工具、性能与恢复报告、安装/卸载/更新与回退包。
+共同交付：feature-matrix.json、contracts.v1.json、asset-manifest.json、视觉偏差记录与逐条验收证据。
+
+当前根 LICENSE 是 MIT，但 CREDITS 明确游戏美术/提取资源不在 MIT 授权内。严格保持风格与直接重新分发游戏素材是两项不同的工作：新增资源交付记录来源，发布前逐项处理保留或替换；Astra 优先提供可独立交付的新扩展素材。mihomo 当前 LICENSE 为 GPL-3.0，固定版本内核随包分发时要携带对应许可、源码交付方式与第三方说明；独立进程是工程边界，不自动决定许可义务。
+
+十一、来源与核验入口
+
+项目源：windows/modules/hud_design_tokens.*；hud_design_controls.*；hud_design_page.*；hud_design_menu.*；windows/app/module_owner.hpp；windows/app/application_package.hpp；windows/native/app_shortcut_service.hpp；LICENSE；CREDITS.md。
+微软开始菜单当前功能：https://support.microsoft.com/en-gb/windows/experience/personalization/customize-the-windows-start-menu?nochrome=true
+Windows Search：https://learn.microsoft.com/en-us/windows/win32/search/using-sql-and-aqs-to-query-the-index
+系统设置入口：https://learn.microsoft.com/en-us/windows/apps/develop/launch/launch-settings
+应用激活：https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/nn-shobjidl_core-iapplicationactivationmanager
+最近目标列表：https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/nf-shobjidl_core-iapplicationdocumentlists-getlist
+Win 键低级钩子约束：https://learn.microsoft.com/en-us/windows/win32/winmsg/lowlevelkeyboardproc
+任务栏固定当前应用：https://learn.microsoft.com/en-us/windows/apps/develop/windows-integration/pin-to-taskbar
+mihomo 控制接口：https://wiki.metacubex.one/api/
+mihomo 配置：https://wiki.metacubex.one/config/general/
+mihomo TUN：https://wiki.metacubex.one/config/inbound/tun/
+mihomo 许可：https://github.com/MetaCubeX/mihomo/blob/Meta/LICENSE

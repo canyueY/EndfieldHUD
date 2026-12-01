@@ -1,0 +1,57 @@
+{
+  "id": "network.settings",
+  "title": "网络设置",
+  "subtitle": "NETWORK SETTINGS",
+  "section": "网络接入",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "network.settings.0",
+      "component": "AppListRow",
+      "label": "系统代理",
+      "value": "关闭",
+      "action": "proxy.setSystemProxy",
+      "target": null
+    },
+    {
+      "id": "network.settings.1",
+      "component": "AppListRow",
+      "label": "TUN 模式",
+      "value": "关闭 · 需要授权",
+      "action": "proxy.setTun",
+      "target": null
+    },
+    {
+      "id": "network.settings.2",
+      "component": "AppListRow",
+      "label": "DNS",
+      "value": "配置解析器",
+      "action": "proxy.updateOverrides",
+      "target": null
+    },
+    {
+      "id": "network.settings.3",
+      "component": "AppListRow",
+      "label": "监听端口",
+      "value": "本机回环地址",
+      "action": "proxy.updateOverrides",
+      "target": null
+    },
+    {
+      "id": "network.settings.4",
+      "component": "AppListRow",
+      "label": "连接已有控制器",
+      "value": "附着模式",
+      "action": "proxy.connectController",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

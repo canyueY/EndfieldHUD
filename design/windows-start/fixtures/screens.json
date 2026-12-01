@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "start.setup",
+    "title": "首次设置",
+    "subtitle": "INITIALIZATION",
+    "section": "选择菜单入口",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "start.setup.0",
+        "component": "CapabilityCard",
+        "label": "Win 键菜单",
+        "value": "设置召唤方式",
+        "action": "settings.update",
+        "target": null
+      },
+      {
+        "id": "start.setup.1",
+        "component": "CapabilityCard",
+        "label": "原生开始菜单",
+        "value": "恢复系统入口",
+        "action": "menu.openNative",
+        "target": null
+      },
+      {
+        "id": "start.setup.2",
+        "component": "CapabilityCard",
+        "label": "继续",
+        "value": "进入首页",
+        "action": "screen.navigate",
+        "target": "start.home"
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "start.home",
+    "title": "开始",
+    "subtitle": "START MENU",
+    "section": "固定应用",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "tiles",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "start.home.0",
+        "component": "PinnedAppTile",
+        "label": "记事本",
+        "value": "文本编辑器",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "start.home.1",
+        "component": "PinnedAppTile",
+        "label": "画图",
+        "value": "图像编辑",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "start.home.2",
+        "component": "PinnedAppTile",
+        "label": "资源管理器",
+        "value": "文件与文件夹",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "start.home.3",
+        "component": "PinnedFolderTile",
+        "label": "办公工具",
+        "value": "固定文件夹",
+        "action": "screen.navigate",
+        "target": "pins.folder"
+      },
+      {
+        "id": "start.home.4",
+        "component": "AppListRow",
+        "label": "全部应用",
+        "value": "浏览应用目录",
+        "action": "screen.navigate",
+        "target": "apps.all"
+      },
+      {
+        "id": "start.home.5",
+        "component": "RecentDocumentCard",
+        "label": "最近项目",
+        "value": "继续上次工作",
+        "action": "screen.navigate",
+        "target": "recent.all"
+      },
+      {
+        "id": "start.home.6",
+        "component": "ProxyStatusCapsule",
+        "label": "代理状态",
+        "value": "规则模式 · 已连接",
+        "action": "screen.navigate",
+        "target": "network.overview"
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "apps.all",
+    "title": "全部应用",
+    "subtitle": "APPLICATIONS",
+    "section": "应用目录",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "apps.all.0",
+        "component": "AppListRow",
+        "label": "画图",
+        "value": "Windows 应用",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "apps.all.1",
+        "component": "AppListRow",
+        "label": "记事本",
+        "value": "Windows 应用",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "apps.all.2",
+        "component": "AppListRow",
+        "label": "资源管理器",
+        "value": "系统工具",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "apps.all.3",
+        "component": "AppListRow",
+        "label": "终端",
+        "value": "开发工具",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "apps.all.4",
+        "component": "AppListRow",
+        "label": "计算器",
+        "value": "实用工具",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "apps.all.5",
+        "component": "AppListRow",
+        "label": "设置",
+        "value": "系统管理",
+        "action": "app.launch",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "search.results",
+    "title": "搜索",
+    "subtitle": "SEARCH",
+    "section": "最佳匹配",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "search.results.0",
+        "component": "SearchResultRow",
+        "label": "记事本",
+        "value": "应用 · 文本编辑器",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "search.results.1",
+        "component": "SearchResultRow",
+        "label": "项目记录.txt",
+        "value": "文档 · 最近打开",
+        "action": "recent.open",
+        "target": null
+      },
+      {
+        "id": "search.results.2",
+        "component": "SearchResultRow",
+        "label": "显示设置",
+        "value": "系统设置",
+        "action": "system.openTool",
+        "target": null
+      },
+      {
+        "id": "search.results.3",
+        "component": "SearchResultRow",
+        "label": "系统搜索",
+        "value": "查看更多结果",
+        "action": "search.openSystem",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "pins.folder",
+    "title": "办公工具",
+    "subtitle": "PINNED FOLDER",
+    "section": "文件夹内容",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "tiles",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "pins.folder.0",
+        "component": "PinnedAppTile",
+        "label": "记事本",
+        "value": "文本编辑器",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "pins.folder.1",
+        "component": "PinnedAppTile",
+        "label": "计算器",
+        "value": "实用工具",
+        "action": "app.launch",
+        "target": null
+      },
+      {
+        "id": "pins.folder.2",
+        "component": "PinnedAppTile",
+        "label": "重命名文件夹",
+        "value": "编辑名称",
+        "action": "pin.renameFolder",
+        "target": null
+      },
+      {
+        "id": "pins.folder.3",
+        "component": "PinnedAppTile",
+        "label": "导出固定区",
+        "value": "保存当前排列",
+        "action": "pin.export",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "recent.all",
+    "title": "最近项目",
+    "subtitle": "RECENT FILES",
+    "section": "最近打开",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "recent.all.0",
+        "component": "RecentDocumentCard",
+        "label": "项目记录.txt",
+        "value": "今天 09:42 · 文档",
+        "action": "recent.open",
+        "target": null
+      },
+      {
+        "id": "recent.all.1",
+        "component": "RecentDocumentCard",
+        "label": "布局草图.png",
+        "value": "昨天 18:10 · 图片",
+        "action": "recent.open",
+        "target": null
+      },
+      {
+        "id": "recent.all.2",
+        "component": "RecentDocumentCard",
+        "label": "组件清单.csv",
+        "value": "昨天 15:28 · 文档",
+        "action": "recent.open",
+        "target": null
+      },
+      {
+        "id": "recent.all.3",
+        "component": "RecentDocumentCard",
+        "label": "清空使用记录",
+        "value": "仅本菜单记录",
+        "action": "recent.clearOwnedHistory",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "system.account",
+    "title": "个人名片",
+    "subtitle": "PERSONAL ID",
+    "section": "个人资料",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "personalProfile",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "system.account.0",
+        "component": "AccountSessionCard",
+        "label": "账户设置",
+        "value": "微软账户",
+        "action": "account.openSettings",
+        "target": null
+      },
+      {
+        "id": "system.account.1",
+        "component": "AccountSessionCard",
+        "label": "切换用户",
+        "value": "选择其他账户",
+        "action": "session.switchUser",
+        "target": null
+      },
+      {
+        "id": "system.account.2",
+        "component": "AccountSessionCard",
+        "label": "注销",
+        "value": "结束当前会话",
+        "action": "session.signOut",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true,
+    "identity": {
+      "component": "AccountSessionCard",
+      "anchor": "card.topRight",
+      "referenceCanvas": [
+        2560,
+        1440
+      ],
+      "referenceRect": [
+        1507,
+        396,
+        150,
+        39
+      ],
+      "background": "transparent",
+      "attachment": "existing profile panel; transform with artwork",
+      "brand": "assets/brand/microsoft.svg",
+      "brandWhen": "session.accountType == microsoft",
+      "lines": [
+        "session.displayName",
+        "session.email"
+      ],
+      "hideMissingEmail": true,
+      "actions": [
+        "account.openSettings",
+        "session.switchUser",
+        "session.signOut"
+      ],
+      "typography": {
+        "family": "HarmonyOS Sans",
+        "referenceFontPx": {
+          "name": 14,
+          "email": 11.8
+        },
+        "weights": {
+          "name": 700,
+          "email": 400
+        },
+        "previewMatrix": [
+          1,
+          -0.038,
+          0.064,
+          1,
+          0,
+          0
+        ],
+        "nativeTransform": "inherit profile canvas projection once"
+      }
+    }
+  },
+  {
+    "id": "system.power",
+    "title": "电源",
+    "subtitle": "POWER",
+    "section": "设备操作",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "system.power.0",
+        "component": "PowerActionSheet",
+        "label": "锁定",
+        "value": "返回 Windows 锁屏",
+        "action": "session.lock",
+        "target": null
+      },
+      {
+        "id": "system.power.1",
+        "component": "PowerActionSheet",
+        "label": "睡眠",
+        "value": "暂停当前会话",
+        "action": "power.sleep",
+        "target": null
+      },
+      {
+        "id": "system.power.2",
+        "component": "PowerActionSheet",
+        "label": "关机",
+        "value": "关闭应用并关闭设备",
+        "action": "power.shutdown",
+        "target": null
+      },
+      {
+        "id": "system.power.3",
+        "component": "PowerActionSheet",
+        "label": "重启",
+        "value": "关闭应用并重新启动",
+        "action": "power.restart",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "system.tools",
+    "title": "常用位置",
+    "subtitle": "LOCATIONS",
+    "section": "系统位置",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "tiles",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "system.tools.0",
+        "component": "SystemLocationTile",
+        "label": "下载",
+        "value": "用户文件夹",
+        "action": "system.openLocation",
+        "target": null
+      },
+      {
+        "id": "system.tools.1",
+        "component": "SystemLocationTile",
+        "label": "文档",
+        "value": "用户文件夹",
+        "action": "system.openLocation",
+        "target": null
+      },
+      {
+        "id": "system.tools.2",
+        "component": "SystemLocationTile",
+        "label": "图片",
+        "value": "用户文件夹",
+        "action": "system.openLocation",
+        "target": null
+      },
+      {
+        "id": "system.tools.3",
+        "component": "SystemLocationTile",
+        "label": "任务管理器",
+        "value": "系统工具",
+        "action": "system.openTool",
+        "target": null
+      },
+      {
+        "id": "system.tools.4",
+        "component": "SystemLocationTile",
+        "label": "Windows 设置",
+        "value": "系统工具",
+        "action": "system.openTool",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "hud.tools",
+    "title": "工具库",
+    "subtitle": "HUD TOOLS",
+    "section": "腕表模块",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "tiles",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "hud.tools.0",
+        "component": "SystemLocationTile",
+        "label": "便笺",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.1",
+        "component": "SystemLocationTile",
+        "label": "文件暂存架",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.2",
+        "component": "SystemLocationTile",
+        "label": "剪贴板",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.3",
+        "component": "SystemLocationTile",
+        "label": "音量",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.4",
+        "component": "SystemLocationTile",
+        "label": "工作模式",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.5",
+        "component": "SystemLocationTile",
+        "label": "事件日志",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.6",
+        "component": "SystemLocationTile",
+        "label": "地图",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.7",
+        "component": "SystemLocationTile",
+        "label": "应用快捷方式",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.8",
+        "component": "SystemLocationTile",
+        "label": "当前播放",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.9",
+        "component": "SystemLocationTile",
+        "label": "账号绑定",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.10",
+        "component": "SystemLocationTile",
+        "label": "投影",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.11",
+        "component": "SystemLocationTile",
+        "label": "阅读器",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.12",
+        "component": "SystemLocationTile",
+        "label": "档案库",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.13",
+        "component": "SystemLocationTile",
+        "label": "影像加工",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.14",
+        "component": "SystemLocationTile",
+        "label": "日历",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.15",
+        "component": "SystemLocationTile",
+        "label": "小游戏",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.16",
+        "component": "SystemLocationTile",
+        "label": "系统设置",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.17",
+        "component": "SystemLocationTile",
+        "label": "显示设置",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.18",
+        "component": "SystemLocationTile",
+        "label": "快捷键",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.19",
+        "component": "SystemLocationTile",
+        "label": "关于",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.20",
+        "component": "SystemLocationTile",
+        "label": "存储",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.21",
+        "component": "SystemLocationTile",
+        "label": "活动监视器",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.22",
+        "component": "SystemLocationTile",
+        "label": "电源",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      },
+      {
+        "id": "hud.tools.23",
+        "component": "SystemLocationTile",
+        "label": "个人名片",
+        "value": "HUD 模块",
+        "action": "hud.openModule",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "start.settings",
+    "title": "菜单设置",
+    "subtitle": "PREFERENCES",
+    "section": "外观与输入",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "start.settings.0",
+        "component": "AppListRow",
+        "label": "主题",
+        "value": "深色 / 浅色",
+        "action": "settings.update",
+        "target": null
+      },
+      {
+        "id": "start.settings.1",
+        "component": "AppListRow",
+        "label": "减少动态效果",
+        "value": "遵循系统偏好",
+        "action": "settings.update",
+        "target": null
+      },
+      {
+        "id": "start.settings.2",
+        "component": "AppListRow",
+        "label": "固定区布局",
+        "value": "紧凑 / 标准",
+        "action": "settings.update",
+        "target": null
+      },
+      {
+        "id": "start.settings.3",
+        "component": "AppListRow",
+        "label": "系统功能",
+        "value": "查看支持情况",
+        "action": "screen.navigate",
+        "target": "system.capabilities"
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "system.capabilities",
+    "title": "系统能力",
+    "subtitle": "CAPABILITIES",
+    "section": "系统委托",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "system.capabilities.0",
+        "component": "CapabilityCard",
+        "label": "手机连接",
+        "value": "由系统应用处理",
+        "action": "system.delegate",
+        "target": null
+      },
+      {
+        "id": "system.capabilities.1",
+        "component": "CapabilityCard",
+        "label": "云搜索",
+        "value": "由 Windows 搜索处理",
+        "action": "search.openSystem",
+        "target": null
+      },
+      {
+        "id": "system.capabilities.2",
+        "component": "CapabilityCard",
+        "label": "原生开始菜单",
+        "value": "打开系统菜单",
+        "action": "menu.openNative",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "network.overview",
+    "title": "网络概览",
+    "subtitle": "NETWORK",
+    "section": "代理运行状态",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "network.overview.0",
+        "component": "ProxyGroupCard",
+        "label": "运行配置",
+        "value": "桌面配置 A",
+        "action": "screen.navigate",
+        "target": "network.profiles"
+      },
+      {
+        "id": "network.overview.1",
+        "component": "ProxyGroupCard",
+        "label": "策略组",
+        "value": "自动选择 · 32 ms",
+        "action": "screen.navigate",
+        "target": "network.proxies"
+      },
+      {
+        "id": "network.overview.2",
+        "component": "ProxyGroupCard",
+        "label": "规则",
+        "value": "规则模式",
+        "action": "screen.navigate",
+        "target": "network.rules"
+      },
+      {
+        "id": "network.overview.3",
+        "component": "ProxyGroupCard",
+        "label": "活动连接",
+        "value": "18 个连接",
+        "action": "screen.navigate",
+        "target": "network.connections"
+      },
+      {
+        "id": "network.overview.4",
+        "component": "ProxyGroupCard",
+        "label": "运行日志",
+        "value": "最近事件",
+        "action": "screen.navigate",
+        "target": "network.logs"
+      },
+      {
+        "id": "network.overview.5",
+        "component": "ProxyGroupCard",
+        "label": "网络设置",
+        "value": "DNS / TUN / 端口",
+        "action": "screen.navigate",
+        "target": "network.settings"
+      },
+      {
+        "id": "network.overview.6",
+        "component": "ProxyGroupCard",
+        "label": "内核管理",
+        "value": "诊断与恢复",
+        "action": "screen.navigate",
+        "target": "network.recovery"
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "network.profiles",
+    "title": "配置与订阅",
+    "subtitle": "PROFILES",
+    "section": "配置库",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "network.profiles.0",
+        "component": "ProfileCard",
+        "label": "桌面配置 A",
+        "value": "正在使用 · 本地 YAML",
+        "action": "proxy.applyProfile",
+        "target": null
+      },
+      {
+        "id": "network.profiles.1",
+        "component": "ProfileCard",
+        "label": "移动配置 B",
+        "value": "待启用 · 订阅",
+        "action": "proxy.applyProfile",
+        "target": null
+      },
+      {
+        "id": "network.profiles.2",
+        "component": "ProfileCard",
+        "label": "导入配置",
+        "value": "选择文件或订阅",
+        "action": "proxy.importProfile",
+        "target": null
+      },
+      {
+        "id": "network.profiles.3",
+        "component": "ProfileCard",
+        "label": "刷新订阅",
+        "value": "获取新版本",
+        "action": "proxy.updateProfile",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "network.proxies",
+    "title": "策略组与节点",
+    "subtitle": "PROXY GROUPS",
+    "section": "节点选择",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "network.proxies.0",
+        "component": "NodeRow",
+        "label": "自动选择",
+        "value": "当前策略组",
+        "action": "proxy.testDelay",
+        "target": null
+      },
+      {
+        "id": "network.proxies.1",
+        "component": "NodeRow",
+        "label": "节点 A",
+        "value": "32 ms · 当前节点",
+        "action": "proxy.selectNode",
+        "target": null
+      },
+      {
+        "id": "network.proxies.2",
+        "component": "NodeRow",
+        "label": "节点 B",
+        "value": "48 ms · 可选",
+        "action": "proxy.selectNode",
+        "target": null
+      },
+      {
+        "id": "network.proxies.3",
+        "component": "NodeRow",
+        "label": "节点 C",
+        "value": "超时 · 上次测试",
+        "action": "proxy.testDelay",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "network.rules",
+    "title": "规则与覆写",
+    "subtitle": "RULE SETS",
+    "section": "匹配顺序",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "network.rules.0",
+        "component": "RuleRow",
+        "label": "本地域名",
+        "value": "DOMAIN-SUFFIX · DIRECT",
+        "action": "proxy.updateOverrides",
+        "target": null
+      },
+      {
+        "id": "network.rules.1",
+        "component": "RuleRow",
+        "label": "媒体服务",
+        "value": "RULE-SET · MEDIA",
+        "action": "proxy.updateOverrides",
+        "target": null
+      },
+      {
+        "id": "network.rules.2",
+        "component": "RuleRow",
+        "label": "默认策略",
+        "value": "MATCH · PROXY",
+        "action": "proxy.updateOverrides",
+        "target": null
+      },
+      {
+        "id": "network.rules.3",
+        "component": "RuleRow",
+        "label": "运行模式",
+        "value": "Rule / Global / Direct",
+        "action": "proxy.setMode",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "network.connections",
+    "title": "活动连接",
+    "subtitle": "CONNECTIONS",
+    "section": "连接列表",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "network.connections.0",
+        "component": "ConnectionRow",
+        "label": "updates.example",
+        "value": "TCP · DIRECT · 24 KB",
+        "action": "proxy.closeConnection",
+        "target": null
+      },
+      {
+        "id": "network.connections.1",
+        "component": "ConnectionRow",
+        "label": "assets.example",
+        "value": "HTTPS · 节点 A · 420 KB",
+        "action": "proxy.closeConnection",
+        "target": null
+      },
+      {
+        "id": "network.connections.2",
+        "component": "ConnectionRow",
+        "label": "media.example",
+        "value": "UDP · 节点 B · 2.1 MB",
+        "action": "proxy.closeConnection",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "network.logs",
+    "title": "运行日志",
+    "subtitle": "EVENT LOG",
+    "section": "近期事件",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "network.logs.0",
+        "component": "AppListRow",
+        "label": "10:12:04",
+        "value": "INFO · 配置载入完成",
+        "action": null,
+        "target": null
+      },
+      {
+        "id": "network.logs.1",
+        "component": "AppListRow",
+        "label": "10:12:05",
+        "value": "INFO · 控制器已连接",
+        "action": null,
+        "target": null
+      },
+      {
+        "id": "network.logs.2",
+        "component": "AppListRow",
+        "label": "10:13:18",
+        "value": "WARN · 节点 C 测试超时",
+        "action": null,
+        "target": null
+      },
+      {
+        "id": "network.logs.3",
+        "component": "AppListRow",
+        "label": "清空显示",
+        "value": "清理本次日志",
+        "action": "proxy.clearLog",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "network.settings",
+    "title": "网络设置",
+    "subtitle": "NETWORK SETTINGS",
+    "section": "网络接入",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "network.settings.0",
+        "component": "AppListRow",
+        "label": "系统代理",
+        "value": "关闭",
+        "action": "proxy.setSystemProxy",
+        "target": null
+      },
+      {
+        "id": "network.settings.1",
+        "component": "AppListRow",
+        "label": "TUN 模式",
+        "value": "关闭 · 需要授权",
+        "action": "proxy.setTun",
+        "target": null
+      },
+      {
+        "id": "network.settings.2",
+        "component": "AppListRow",
+        "label": "DNS",
+        "value": "配置解析器",
+        "action": "proxy.updateOverrides",
+        "target": null
+      },
+      {
+        "id": "network.settings.3",
+        "component": "AppListRow",
+        "label": "监听端口",
+        "value": "本机回环地址",
+        "action": "proxy.updateOverrides",
+        "target": null
+      },
+      {
+        "id": "network.settings.4",
+        "component": "AppListRow",
+        "label": "连接已有控制器",
+        "value": "附着模式",
+        "action": "proxy.connectController",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  },
+  {
+    "id": "network.recovery",
+    "title": "内核与恢复",
+    "subtitle": "CORE RECOVERY",
+    "section": "内核控制",
+    "viewport": [
+      590,
+      510
+    ],
+    "layout": "rows",
+    "scroll": "body",
+    "items": [
+      {
+        "id": "network.recovery.0",
+        "component": "RestoreBanner",
+        "label": "启动内核",
+        "value": "托管模式",
+        "action": "proxy.startCore",
+        "target": null
+      },
+      {
+        "id": "network.recovery.1",
+        "component": "RestoreBanner",
+        "label": "停止内核",
+        "value": "断开托管连接",
+        "action": "proxy.stopCore",
+        "target": null
+      },
+      {
+        "id": "network.recovery.2",
+        "component": "RestoreBanner",
+        "label": "更新内核",
+        "value": "检查可用版本",
+        "action": "proxy.updateCore",
+        "target": null
+      },
+      {
+        "id": "network.recovery.3",
+        "component": "RestoreBanner",
+        "label": "回退内核",
+        "value": "上个已验证版本",
+        "action": "proxy.rollbackCore",
+        "target": null
+      },
+      {
+        "id": "network.recovery.4",
+        "component": "RestoreBanner",
+        "label": "恢复网络",
+        "value": "还原本菜单持有的设置",
+        "action": "proxy.restoreOwnedNetwork",
+        "target": null
+      }
+    ],
+    "header": "HUDModuleTitle",
+    "motion": "DesignMotion::enterAt",
+    "fixture": true
+  }
+]

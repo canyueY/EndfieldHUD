@@ -1,0 +1,42 @@
+交给 GPT-6.2 Astra 的 UI 与美术执行任务
+
+项目目录：D:\HuaweiMoveData\Users\残月Y\Desktop\终末地UI菜单
+先阅读同目录 01-完整方案.txt 与 contracts.v1.json。本任务只负责视觉规格、素材、状态设计与 mock 原型；Windows 系统功能、真实代理内核与生产 C++ 接入由 Grok 负责。
+
+目标：严格延续当前 EndfieldHUD 的腕表式外壳、机械展开、切角板、灰黄黑配色、字体与透视层次，把开始菜单和 Clash 代理管理做成同一套视觉系统。默认外壳继续复用原项目。先研究 Sources/HUDDesign*.swift 和 windows/modules/hud_design_*，以 Windows 实际渲染为交付验收对象；Sources 是视觉参考，不是要求移植为 Swift 产品。
+
+第一批交付：
+1. design/windows-start/baseline/：原有颜色、字号、tracking、基线、切角、阴影、图标、层级、缓动和时长的可读导出，以及首页/列表/弹层/深浅主题的原项目截图与动效参考。先把 FAD41F 配置映射到原作者 authoredYellow 停靠点，禁止自行使用近似色替换。
+2. design/windows-start/tokens/design-tokens.json：旧 token 原值与新增 start.* / network.* 命名空间；记录来源，新增例外说明用途。
+3. 四张母版：S01 开始首页、S02 全部应用、S03 搜索结果、N01 网络概览。保留原外壳与导航，验证主内容的文字密度和真实应用图标尺度，首页先突出搜索、固定应用和启动效率。
+4. 先交母版与契约校验，再扩展全页面，避免所有页面完成后才发现接口或密度不成立。
+
+完整页面：
+S00 首次配置/恢复；S01 首页；S02 全部应用；S03 搜索；S04 固定文件夹；S05 最近项目；S06 账户；S07 电源；S08 系统工具；S09 HUD 工具库；S10 设置；S11 能力/系统委托。
+N01 网络概览；N02 配置与订阅；N03 节点/策略组；N04 规则/覆写；N05 连接；N06 日志；N07 DNS/TUN/端口；N08 内核/恢复。
+
+新增组件必须拆层：
+SearchField、PinnedAppTile、PinnedFolderTile、AppListRow、AlphabetIndex、SearchResultRow、RecentDocumentCard、AccountSessionCard、PowerActionSheet、SystemLocationTile、CapabilityCard、ProxyStatusCapsule、ProfileCard、ProxyGroupCard、NodeRow、LatencyBadge、TrafficReadout、ConnectionRow、RuleRow、ConfigDiffSheet、RestoreBanner。
+
+每个组件交付：稳定 ID、使用场景、逻辑尺寸/最小尺寸、布局约束、锚点、padding、文字样式、图标光学尺寸、hit shape、状态表、动画 timeline、ViewModel 字段引用、Action ID、空/错/加载设计。focus 和 hover 分开；selected 与 disabled 可组合。错误反馈用文字和符号，不能仅改颜色。
+
+素材要求：
+• 切角/线框/图标优先 SVG path 或可编译几何。PNG 只承担纹理/插画等位图内容，按 1x/2x/3x/4x 输出；说明预乘 alpha、色彩空间、裁切与可伸缩区域。
+• 动态数字、标签、应用名称、状态文字由原生字体绘制，不烘焙进图；应用品牌图标使用系统提取的真实图标，不让图像生成模型重画。
+• assets/manifest.json 含 id、路径、逻辑尺寸、像素倍率、来源、license、hash；禁止绝对机器路径。
+• scenes/<screenId>.json 与 motion/<componentId>.json 是可验证的交换提案，由 Grok 实现加载/转换器。不要假设现有引擎已经能读取新格式。
+• 原型放 prototypes/，只接 contracts fixtures；伪数据必须标明 mock。原型框架不限，但生产目标保持 C++ 原生渲染，不能把浏览器原型当作生产接入完成。
+
+必须设计的异常状态：
+长应用名、无图标、损坏快捷方式、1000+ 应用、无最近项目、搜索无结果/索引失效/权限不足、输入法组合、管理员动作等待系统确认、系统功能不可用、Phone Link 未安装、联网信息不支持。
+代理：无配置、导入中、验证失败、控制器连接失败/鉴权失败、内核离线、节点未测试/超时、空策略组、订阅失效/无流量头、端口冲突、TUN 未授权/失败、系统代理被其他客户端接管、配置应用失败并恢复。
+
+修正已有可读性问题：任意强调色下主按钮文字仍可辨认；占位文字和副标签提升可读性；弹层必须限制在宿主可视区，内容过高时滚动。默认主题尽量保持原效果，自定义极端色允许生成专门的 onAccent 文字色并记录规则。
+
+适配与验收：590×510 逻辑子页基准、1080p/1440p/4K、100/125/150/200% DPI、1366×768 最小工作区；深浅主题、自定义黑白色、减少动态效果、高对比度；中文、英文、日文/韩文长文本。触摸模式使用单独密度/命中区方案，不统一缩小全部控件。
+
+交付截图：每页面默认、空、错、加载；所有基础控件状态板；四种 DPI 样本；原项目与新页面并排对照。动画交关键帧、曲线、持续时间、延迟和中断/反向/重复触发规则，提供可播放参考。
+
+工作边界：可改 design/windows-start/；共享 contracts/ 先与 Grok 冻结。生产 windows/ 实现由 Grok 接入，不自行改写系统操作、真实内核/订阅、注册表、Win 键接管或数据仓库。所有待实现动作保留稳定 Action ID，禁止将“打开了漂亮弹层”描述成真实功能成功。
+
+完成标准：Grok 能仅依据资源包、规格、fixtures 和状态表接入每个 UI 状态，无需猜测布局、动效、命中或接口含义；新增素材可追溯来源，清楚区分游戏原有资源与新增可交付资源。

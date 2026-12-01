@@ -1,0 +1,41 @@
+{
+  "id": "network.connections",
+  "title": "活动连接",
+  "subtitle": "CONNECTIONS",
+  "section": "连接列表",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "network.connections.0",
+      "component": "ConnectionRow",
+      "label": "updates.example",
+      "value": "TCP · DIRECT · 24 KB",
+      "action": "proxy.closeConnection",
+      "target": null
+    },
+    {
+      "id": "network.connections.1",
+      "component": "ConnectionRow",
+      "label": "assets.example",
+      "value": "HTTPS · 节点 A · 420 KB",
+      "action": "proxy.closeConnection",
+      "target": null
+    },
+    {
+      "id": "network.connections.2",
+      "component": "ConnectionRow",
+      "label": "media.example",
+      "value": "UDP · 节点 B · 2.1 MB",
+      "action": "proxy.closeConnection",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

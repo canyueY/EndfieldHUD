@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>EndfieldHUD</title>
+        <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+        <description>Signed EndfieldHUD updates</description>
+        <language>en</language>
+        <item>
+            <title>1.3.1</title>
+            <pubDate>Mon, 09 Nov 2026 07:08:20 -0800</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-macOS.zip" length="62464688" type="application/octet-stream" sparkle:edSignature="U2F41V8FlbNs5hIoc++trMTbGVXm51XApVD9t7W26oUtbxPD6LBl0u4DkIKrRppeZBxZrdErqE5FF8MQgHKOCQ=="></enclosure>
+        </item>
+        <item>
+            <title>1.3.0</title>
+            <pubDate>Wed, 04 Nov 2026 10:47:35 -0800</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"># EndfieldHUD 1.3.0
+
+- Redesigned every centre module and the shell in the Endfield style, with a Light theme, theme colours, and HarmonyOS Sans with Noto Sans for Chinese, Japanese and Korean.
+- Added Recording mode, an optional daily boot log and facility alerts, classified Archive documents, and Notes TEXT and TODO tabs with colours and formatting.
+- Improved Now Playing, Volume, E-Reader, Calendar, Map, Activity Monitor (GPU), Storage, App Shortcuts and Settings.
+</description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.3.0/EndfieldHUD-1.3.0-build19-macOS.zip" length="61944365" type="application/octet-stream" sparkle:edSignature="teZ9QnPXjpGBpgMTgzpFzYc/Z2TTCelt1g4ekKS08zdahngcrq0OdHKC1DvenfA4Ru6geSZ1MI/P/b4Q+FAPDA=="></enclosure>
+        </item>
+        <item>
+            <title>1.2.0</title>
+            <pubDate>Tue, 06 Oct 2026 23:20:57 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"></description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.2.0/EndfieldHUD-1.2.0-build18-macOS.zip" length="28977894" type="application/octet-stream" sparkle:edSignature="I6CflMRWZVk4dv5Fbk+QFt8mzFCCDDmh0ail18uPzHkeRt/iQyiSlzknB//nQ/VXsf6SrFFR7QqGzDHTfZz6AA=="></enclosure>
+        </item>
+        <item>
+            <title>1.2.0</title>
+            <pubDate>Tue, 06 Oct 2026 19:57:35 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.2.0/EndfieldHUD-1.2.0-build17-macOS.zip" length="28981181" type="application/octet-stream" sparkle:edSignature="mfN/3JBu/E86JkX4e6ikqkPfvyfUdtrR2dVOW4BSfP4SCc3/q1ToAlLt/23jXznSAb5eF0SQNAg5ibjd9QTnBA=="></enclosure>
+        </item>
+        <item>
+            <title>1.2.0</title>
+            <pubDate>Tue, 06 Oct 2026 17:41:45 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"># EndfieldHUD 1.2.0
+
+- Added Archive, Reader, Media Assembly, Projection, Calendar, Now Playing and the OrbiPom minigame, with richer notes and updated HUD controls.
+- Added Mainland China and Global account linking, profile sync, and sanity countdowns with manual and automatic refresh.
+- Reorganized navigation and reduced resource loading for unopened sections.
+
+For Apple silicon and Intel Macs. Install using the **PKG** or **DMG** below.
+
+This release is not notarized; macOS may require **System Settings → Privacy &amp; Security → Open Anyway**.
+</description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.2.0/EndfieldHUD-1.2.0-build16-macOS.zip" length="28957143" type="application/octet-stream" sparkle:edSignature="W2ZzcbquuwGJFyBpvH/T7OT9++uICfEecwV3ZOunhpOBOzxGXfM9NaTZUEQo+bugLcDH7PlBhvSvUvukEdTSCA=="></enclosure>
+        </item>
+        <item>
+            <title>1.2.0</title>
+            <pubDate>Tue, 06 Oct 2026 14:52:47 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"># EndfieldHUD 1.2.0
+
+- Added Archive, Reader, Media Assembly, Projection, Calendar, Now Playing and the OrbiPom minigame, with richer notes and updated HUD controls.
+- Added Mainland China and Global account linking, profile sync, and sanity countdowns with manual and automatic refresh.
+- Reorganized navigation and reduced resource loading for unopened sections.
+
+For Apple silicon and Intel Macs. Install using the **PKG** or **DMG** below.
+
+This release is not notarized; macOS may require **System Settings → Privacy &amp; Security → Open Anyway**.
+</description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.2.0/EndfieldHUD-1.2.0-build15-macOS.zip" length="28929448" type="application/octet-stream" sparkle:edSignature="VsLvjkFViyV8sLp6XtNN4678ceZC8BWrdMd1BUBsmuwnwQhpJ/1MdvHXoZw/knz9/IKOkcY3EWSnOyKYFWdEBg=="></enclosure>
+        </item>
+        <item>
+            <title>1.2.0</title>
+            <pubDate>Mon, 05 Oct 2026 20:34:33 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"># EndfieldHUD 1.2.0
+
+- Added Archive, Reader, Media Assembly, Projection, Calendar, Now Playing and the OrbiPom minigame, with richer notes and updated HUD controls.
+- Added Mainland China and Global account linking, profile sync, and sanity countdowns with manual and automatic refresh.
+- Reorganized navigation and reduced resource loading for unopened sections.
+
+For Apple silicon and Intel Macs. Install using the **PKG** or **DMG** below.
+
+This release is not notarized; macOS may require **System Settings → Privacy &amp; Security → Open Anyway**.
+</description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.2.0/EndfieldHUD-1.2.0-build14-macOS.zip" length="28727616" type="application/octet-stream" sparkle:edSignature="3o6u14SIFgDGlqyTiAPh5GPGq2gAo+p6bIYU6JzwmJ2JxlBWjfLSE0dzJyVCMkVetVelzh9zQwkQXV9IdBhCAw=="></enclosure>
+        </item>
+        <item>
+            <title>1.1.1</title>
+            <pubDate>Sun, 04 Oct 2026 00:37:48 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">Improved HUD opening, tab switching and Activity Monitor responsiveness, with less repeated rendering work and memory retained after closing.
+Drag files onto the menu bar icon to add them to Temporary File Shelf. Improved Low Power behavior and matched Activity Monitor’s icon glow to Storage.
+</description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.1.1/EndfieldHUD-1.1.1-build13-macOS.zip" length="22426805" type="application/octet-stream" sparkle:edSignature="D7FnemeXUtRSpfaTiFMftomL4+yi4npLWerLqqT8ELIQW26EiDyjn67JuTMLyQ1JZhbdjUiM0963F1YljgtGBA=="></enclosure>
+        </item>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Fri, 02 Oct 2026 15:22:35 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">New game-inspired HUD interface and animations, with existing tools and saved data preserved. Added Korean, improved sidebar scrolling, and fixed the HUD cursor.
+</description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.1.0/EndfieldHUD-1.1.0-build12-macOS.zip" length="22025137" type="application/octet-stream" sparkle:edSignature="AMnWHdtYMAmS4mZJHQkRW3BzIWiSF7xu3FzCRng7wcKDsZkhYG2qZQDaXNV+EJ/2LeHQobwdrabnYpcZZkuvAw=="></enclosure>
+        </item>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Mon, 28 Sep 2026 23:23:33 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"># EndfieldHUD 1.0.1
+
+- Added Traditional Chinese and Japanese throughout the interface. Language selection now uses the same animated list as display selection.
+- Enlarged the menu-bar icon and removed the two older crystal/gem icon choices. Saved icon preferences remain compatible.
+- Added English, Simplified Chinese, Traditional Chinese and Japanese READMEs, with installation, permissions, screenshots and animated previews using sample data.
+- Improved localized label sizing and refreshing when switching languages.
+
+## Install or update
+
+Download **EndfieldHUD-1.0.1-macOS.dmg**, drag **EndfieldHUD.app** to **Applications**, eject the disk image, then open the installed app. The default summon hotkey is **Control + backtick**. Existing installed release copies can use **Check for Updates** in the menu bar or About. Your settings and saved data are retained.
+
+The ZIP contains the same universal app. A source ZIP and SHA-256 checksums are included.
+
+**Requirements:** Apple silicon/macOS 11+ or Intel/macOS 10.15.4+. Per-app volume requires macOS 14.2+ and System Audio Recording permission. Automatic Focus requires macOS 13+ and two user-created Shortcuts; see the README setup steps.
+
+The app is ad hoc signed and **not Apple-notarized**. macOS may require its per-app **Open Anyway** approval. Live testing is on an M2 MacBook Air with macOS 15.7.4; other hardware and OS versions have not received equivalent live coverage.
+
+Instructions: [English](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.md) · [简体中文](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.zh-CN.md) · [繁體中文](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.zh-TW.md) · [日本語](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.ja.md)
+
+Original code: MIT. Unofficial fan project; game artwork belongs to its respective owners. See [credits](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/CREDITS.md).
+
+---
+
+新增繁體中文和日语，语言选择改为与显示器选择相同的列表。菜单栏图标加大，移除两个旧版结晶图标，并新增四种语言的安装说明、截图及动画预览。已有设置和保存的数据会保留。
+
+新增繁體中文與日文，語言選擇改為與顯示器選擇相同的清單。選單列圖示加大，移除兩個舊版結晶圖示，並新增四種語言的安裝說明、截圖及動畫預覽。既有設定與儲存的資料會保留。
+
+繁体字中国語と日本語に対応しました。言語は画面の選択と同じ形式の一覧から選べます。メニューバーのアイコンを大きくし、古い結晶アイコン2種類を選択肢から削除しました。4言語のREADMEにインストール手順、スクリーンショット、アニメーションを追加しました。設定と保存済みのデータは引き継がれます。
+</description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.0.1/EndfieldHUD-1.0.1-build11-macOS.zip" length="8116696" type="application/octet-stream" sparkle:edSignature="haCbS9jTENNIsy0cCM6m+tdFTCUjPrSfq+VsiyD/O7V3GydqZOqXu5haTHZlmxRc6g2X35TZJqr8FU3xBu+TCg=="></enclosure>
+        </item>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Mon, 28 Sep 2026 21:36:43 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"># EndfieldHUD 1.0.1
+
+- Added Traditional Chinese and Japanese throughout the interface. Language selection now uses the same animated list as display selection.
+- Enlarged the menu-bar icon and removed the two older crystal/gem icon choices. Saved icon preferences remain compatible.
+- Added English, Simplified Chinese, Traditional Chinese and Japanese READMEs, with installation, permissions, screenshots and animated previews using sample data.
+- Improved localized label sizing and refreshing when switching languages.
+
+## Install or update
+
+Download **EndfieldHUD-1.0.1-macOS.dmg**, drag **EndfieldHUD.app** to **Applications**, eject the disk image, then open the installed app. The default summon hotkey is **Control + backtick**. Existing installed release copies can use **Check for Updates** in the menu bar or About. Your settings and saved data are retained.
+
+The ZIP contains the same universal app. A source ZIP and SHA-256 checksums are included.
+
+**Requirements:** Apple silicon/macOS 11+ or Intel/macOS 10.15.4+. Per-app volume requires macOS 14.2+ and System Audio Recording permission. Automatic Focus requires macOS 13+ and two user-created Shortcuts; see the README setup steps.
+
+The app is ad hoc signed and **not Apple-notarized**. macOS may require its per-app **Open Anyway** approval. Live testing is on an M2 MacBook Air with macOS 15.7.4; other hardware and OS versions have not received equivalent live coverage.
+
+Instructions: [English](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.md) · [简体中文](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.zh-CN.md) · [繁體中文](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.zh-TW.md) · [日本語](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.ja.md)
+
+Original code: MIT. Unofficial fan project; game artwork belongs to its respective owners. See [credits](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/CREDITS.md).
+
+---
+
+新增繁體中文和日语，语言选择改为与显示器选择相同的列表。菜单栏图标加大，移除两个旧版结晶图标，并新增四种语言的安装说明、截图及动画预览。已有设置和保存的数据会保留。
+
+新增繁體中文與日文，語言選擇改為與顯示器選擇相同的清單。選單列圖示加大，移除兩個舊版結晶圖示，並新增四種語言的安裝說明、截圖及動畫預覽。既有設定與儲存的資料會保留。
+
+繁体字中国語と日本語に対応しました。言語は画面の選択と同じ形式の一覧から選べます。メニューバーのアイコンを大きくし、古い結晶アイコン2種類を選択肢から削除しました。4言語のREADMEにインストール手順、スクリーンショット、アニメーションを追加しました。設定と保存済みのデータは引き継がれます。
+</description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.0.1/EndfieldHUD-1.0.1-build10-macOS.zip" length="8109066" type="application/octet-stream" sparkle:edSignature="lyGt2cDYJaas8P4G8NSatLtbMzpqk389D2YWy3nyzWWuVzGTijESFOh8y32gpLUWRF8VO6EjJ7maFv3zrhLwAQ=="></enclosure>
+        </item>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Mon, 28 Sep 2026 20:52:51 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"># EndfieldHUD 1.0.1
+
+- Added Traditional Chinese and Japanese throughout the interface. Language selection now uses the same animated list as display selection.
+- Enlarged the menu-bar icon and removed the two older crystal/gem icon choices. Saved icon preferences remain compatible.
+- Added English, Simplified Chinese, Traditional Chinese and Japanese READMEs, with installation, permissions, screenshots and animated previews using sample data.
+- Improved localized label sizing and refreshing when switching languages.
+
+## Install or update
+
+Download **EndfieldHUD-1.0.1-macOS.dmg**, drag **EndfieldHUD.app** to **Applications**, eject the disk image, then open the installed app. The default summon hotkey is **Control + backtick**. Existing installed release copies can use **Check for Updates** in the menu bar or About. Your settings and saved data are retained.
+
+The ZIP contains the same universal app. A source ZIP and SHA-256 checksums are included.
+
+**Requirements:** Apple silicon/macOS 11+ or Intel/macOS 10.15.4+. Per-app volume requires macOS 14.2+ and System Audio Recording permission. Automatic Focus requires macOS 13+ and two user-created Shortcuts; see the README setup steps.
+
+The app is ad hoc signed and **not Apple-notarized**. macOS may require its per-app **Open Anyway** approval. Live testing is on an M2 MacBook Air with macOS 15.7.4; other hardware and OS versions have not received equivalent live coverage.
+
+Instructions: [English](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.md) · [简体中文](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.zh-CN.md) · [繁體中文](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.zh-TW.md) · [日本語](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/README.ja.md)
+
+Original code: MIT. Unofficial fan project; game artwork belongs to its respective owners. See [credits](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.1/CREDITS.md).
+
+---
+
+新增繁體中文和日语，语言选择改为与显示器选择相同的列表。菜单栏图标加大，移除两个旧版结晶图标，并新增四种语言的安装说明、截图及动画预览。已有设置和保存的数据会保留。
+
+新增繁體中文與日文，語言選擇改為與顯示器選擇相同的清單。選單列圖示加大，移除兩個舊版結晶圖示，並新增四種語言的安裝說明、截圖及動畫預覽。既有設定與儲存的資料會保留。
+
+繁体字中国語と日本語に対応しました。言語は画面の選択と同じ形式の一覧から選べます。メニューバーのアイコンを大きくし、古い結晶アイコン2種類を選択肢から削除しました。4言語のREADMEにインストール手順、スクリーンショット、アニメーションを追加しました。設定と保存済みのデータは引き継がれます。
+</description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.0.1/EndfieldHUD-1.0.1-build9-macOS.zip" length="8094924" type="application/octet-stream" sparkle:edSignature="2zMMiXe57xenXntqAh+4AmbXxmny/MpUurCmer9ZmYPzl5TZO4DUk5F2maqOaHKEqH+Ub+CPVYIMi7CaIPbODg=="></enclosure>
+        </item>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Mon, 28 Sep 2026 16:11:46 -0700</pubDate>
+            <link>https://github.com/DDDuoDuo/EndfieldHUD</link>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.15.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"># EndfieldHUD 1.0
+
+The first stable release of EndfieldHUD, an unofficial Endfield-inspired macOS HUD.
+
+- Notes, temporary file shelf, clipboard, app shortcuts, map and personal card.
+- Work Mode, volume controls, battery/device information, Storage and Activity Monitor.
+- Configurable appearance, display selection and summon hotkey.
+- Update checks in the menu bar and About, new-release notifications, and signed automatic updates for installed release copies.
+- Final navigation polish: “便笺” and “剪贴板” labels, restored Activity Monitor chart icon, and balanced bottom-button icons.
+
+## Download and install
+
+Download **EndfieldHUD-1.0.0-macOS.dmg**, drag **EndfieldHUD.app** to **Applications**, eject the disk image, and open the installed app. The default summon shortcut is **Ctrl + backtick**. The ZIP contains the same universal application; the source ZIP and SHA-256 checksums are also included.
+
+Apple silicon requires macOS 11 or later; Intel requires macOS 10.15.4 or later. Live testing has been performed on an M2 MacBook Air running macOS 15.7.4. Other hardware and older supported systems have not received equivalent testing.
+
+The application is **ad hoc signed and not notarized**; macOS may require its per-app “Open Anyway” approval. See [installation and compatibility](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.0/docs/testing-build.md).
+
+Per-app volume requires macOS 14.2+, System Audio Recording permission, and compatible audio hardware. Automatic Focus requires macOS 13+ and the user's two configured Shortcuts; installing the app does not install those shortcuts. See [Focus setup](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.0/docs/audio-and-work-mode.md#automatic-focus-setup).
+
+Update signatures, packaging and update coordination are verified. A live upgrade between published updater-enabled versions has not yet been exercised; this is the first release that includes that updater.
+
+Original code: MIT. Game artwork belongs to its respective owners; see [credits](https://github.com/DDDuoDuo/EndfieldHUD/blob/v1.0.0/CREDITS.md).
+
+---
+
+首个正式版本。下载 DMG 后，将应用拖入“应用程序”，推出磁盘映像，再打开应用。默认快捷键为 **Control + `**。
+
+此版本包含便笺、文件暂存架、剪贴板、应用快捷方式、地图、个人名片、工作模式、音量、电量、存储及活动监视器，并提供检查更新、更新通知和签名自动更新。
+
+应用尚未经过 Apple 公证。各功能的系统要求、专注模式快捷指令配置及已验证范围见上方说明。非官方同人项目。
+</description>
+            <enclosure url="https://github.com/DDDuoDuo/EndfieldHUD/releases/download/v1.0.0/EndfieldHUD-1.0.0-macOS.zip" length="8065162" type="application/octet-stream" sparkle:edSignature="lhZdmKVjT31oVtfQvXilHn0voMSul4DbdIwSIZgrpKvbyI7+EWvNYqncF1+1W/h9ml3T6P1iB6Sww0JLf31rBw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: QhONiPNFOMXojdecc00/IKXsc80oUxDg6VjPq6c66tHyqI97Z7i7/T2RRqnRHj3KX6G3sjIuFMCv+45bHXibAw==
+length: 24352
+-->

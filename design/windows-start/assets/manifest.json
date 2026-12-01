@@ -1,0 +1,742 @@
+[
+  {
+    "id": "microsoft",
+    "path": "assets/brand/microsoft.svg",
+    "kind": "vector",
+    "logicalSize": [
+      100,
+      22
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Microsoft four-square and wordmark, user-supplied visual reference",
+    "license": "Microsoft trademark",
+    "sha256": "b9fe0fa67eb7d636d5caeab7bbd3d86737405b91e8835ec72cf83ffcccf774e5"
+  },
+  {
+    "id": "hatch@1x",
+    "path": "assets/hatch@1x.png",
+    "kind": "raster",
+    "logicalSize": [
+      24,
+      8
+    ],
+    "pixelRatio": 1,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "a1c9d5abfb77947b3fefa4b846cc8a7b146b420b9d0bc7fe30cbbe6ecaa2201a"
+  },
+  {
+    "id": "hatch@2x",
+    "path": "assets/hatch@2x.png",
+    "kind": "raster",
+    "logicalSize": [
+      24,
+      8
+    ],
+    "pixelRatio": 2,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "0eeed50449235c1d2f595cc118e6df9e89071b3b64544004c7c4bf4653671e27"
+  },
+  {
+    "id": "hatch@3x",
+    "path": "assets/hatch@3x.png",
+    "kind": "raster",
+    "logicalSize": [
+      24,
+      8
+    ],
+    "pixelRatio": 3,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "b867689335906289a8538c124445414d91fc431f304df3fbaf71fd126a0792b4"
+  },
+  {
+    "id": "hatch@4x",
+    "path": "assets/hatch@4x.png",
+    "kind": "raster",
+    "logicalSize": [
+      24,
+      8
+    ],
+    "pixelRatio": 4,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "4fa4a92b7d12b629c8ca76ede12604b8171bfe3b5afc0ae87c0f9d3282c67a78"
+  },
+  {
+    "id": "account.openSettings",
+    "path": "assets/icons/account.openSettings.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "878dea79e00900b5be3abcecb5f335279f9586f58297088caf391c934bbdd16f"
+  },
+  {
+    "id": "AccountSessionCard",
+    "path": "assets/icons/AccountSessionCard.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "4c9aca573a723eae4bb9ed258fddd0390c4d81047f35e52a439b7e03af7452ef"
+  },
+  {
+    "id": "AlphabetIndex",
+    "path": "assets/icons/AlphabetIndex.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "7af5358a917035a0961106056f8ff229e93d2b9ea4390a04bbdcdc7f5495dbb3"
+  },
+  {
+    "id": "AppListRow",
+    "path": "assets/icons/AppListRow.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "4c9aca573a723eae4bb9ed258fddd0390c4d81047f35e52a439b7e03af7452ef"
+  },
+  {
+    "id": "CapabilityCard",
+    "path": "assets/icons/CapabilityCard.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "b1adfb7c1531f2306847c7b9fa61cd25d83ddacbc612d6b53d2272aba125469b"
+  },
+  {
+    "id": "ConfigDiffSheet",
+    "path": "assets/icons/ConfigDiffSheet.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "05bdb15a36fb267347b95a91753b78790a42892ffb985c9ffd150a8f952edfd7"
+  },
+  {
+    "id": "ConnectionRow",
+    "path": "assets/icons/ConnectionRow.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "4c3b646cabfcc3e000611e3af854df14145181898857f8db2be9fe952eba4573"
+  },
+  {
+    "id": "LatencyBadge",
+    "path": "assets/icons/LatencyBadge.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "5a32cd0dcfd87146d098df4da697078e12b2bd9c33cbe36e86e52cf99a8ccecd"
+  },
+  {
+    "id": "NodeRow",
+    "path": "assets/icons/NodeRow.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "4c3b646cabfcc3e000611e3af854df14145181898857f8db2be9fe952eba4573"
+  },
+  {
+    "id": "PinnedAppTile",
+    "path": "assets/icons/PinnedAppTile.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "4c9aca573a723eae4bb9ed258fddd0390c4d81047f35e52a439b7e03af7452ef"
+  },
+  {
+    "id": "PinnedFolderTile",
+    "path": "assets/icons/PinnedFolderTile.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "7a048309cf7ee570cbc2de97eb575dfe49079785129be3f9dbde5e67ad3f9157"
+  },
+  {
+    "id": "power.restart",
+    "path": "assets/icons/power.restart.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "b82a4bd3e34c9c68180894abd67a118fcab3e865cfd00ea95c6bf27a7eaaef19"
+  },
+  {
+    "id": "power.shutdown",
+    "path": "assets/icons/power.shutdown.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "0653df70a847c5eb60cd52c2a213eefe2a64a25cc990670e075b8029e27b6a72"
+  },
+  {
+    "id": "power.sleep",
+    "path": "assets/icons/power.sleep.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "69cb854dba4f592e08674f6d09da3c7646ab40ef0217d86e1e7d484201d598af"
+  },
+  {
+    "id": "PowerActionSheet",
+    "path": "assets/icons/PowerActionSheet.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "b12db407554f31e8901a4b8fdab8f86da2f3d6943a33e9ebd1c2a254e98dc84b"
+  },
+  {
+    "id": "ProfileCard",
+    "path": "assets/icons/ProfileCard.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "05bdb15a36fb267347b95a91753b78790a42892ffb985c9ffd150a8f952edfd7"
+  },
+  {
+    "id": "ProxyGroupCard",
+    "path": "assets/icons/ProxyGroupCard.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "4c3b646cabfcc3e000611e3af854df14145181898857f8db2be9fe952eba4573"
+  },
+  {
+    "id": "ProxyStatusCapsule",
+    "path": "assets/icons/ProxyStatusCapsule.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "4c3b646cabfcc3e000611e3af854df14145181898857f8db2be9fe952eba4573"
+  },
+  {
+    "id": "RecentDocumentCard",
+    "path": "assets/icons/RecentDocumentCard.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "05bdb15a36fb267347b95a91753b78790a42892ffb985c9ffd150a8f952edfd7"
+  },
+  {
+    "id": "RestoreBanner",
+    "path": "assets/icons/RestoreBanner.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "b1adfb7c1531f2306847c7b9fa61cd25d83ddacbc612d6b53d2272aba125469b"
+  },
+  {
+    "id": "RuleRow",
+    "path": "assets/icons/RuleRow.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "7af5358a917035a0961106056f8ff229e93d2b9ea4390a04bbdcdc7f5495dbb3"
+  },
+  {
+    "id": "SearchField",
+    "path": "assets/icons/SearchField.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "7af5358a917035a0961106056f8ff229e93d2b9ea4390a04bbdcdc7f5495dbb3"
+  },
+  {
+    "id": "SearchResultRow",
+    "path": "assets/icons/SearchResultRow.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "05bdb15a36fb267347b95a91753b78790a42892ffb985c9ffd150a8f952edfd7"
+  },
+  {
+    "id": "session.lock",
+    "path": "assets/icons/session.lock.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "1940a0f1233c08ec8967549a5ff33c3f195e8dcaabbf119a63d199b36b96bedc"
+  },
+  {
+    "id": "session.signOut",
+    "path": "assets/icons/session.signOut.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "d83b53eb559416ceabcad84cf120abdf2f5a6035045da17f2ee9983f89bc5570"
+  },
+  {
+    "id": "session.switchUser",
+    "path": "assets/icons/session.switchUser.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "2f334b590eaba46fc21840027293e023434d20893ec3e0514fbe4e08994eee00"
+  },
+  {
+    "id": "SystemLocationTile",
+    "path": "assets/icons/SystemLocationTile.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "7a048309cf7ee570cbc2de97eb575dfe49079785129be3f9dbde5e67ad3f9157"
+  },
+  {
+    "id": "TrafficReadout",
+    "path": "assets/icons/TrafficReadout.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "Astra geometric drawing",
+    "license": "project MIT",
+    "sha256": "5a32cd0dcfd87146d098df4da697078e12b2bd9c33cbe36e86e52cf99a8ccecd"
+  },
+  {
+    "id": "clash",
+    "path": "assets/nav/clash.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "User supplied navigation icon, traced contour",
+    "license": "user-supplied",
+    "sha256": "d75039043f465b8b20430bd820232bbeef9422e6cfeaf3da0bd671b136069795"
+  },
+  {
+    "id": "home",
+    "path": "assets/nav/home.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "User supplied navigation icon, traced contour",
+    "license": "user-supplied",
+    "sha256": "d20450615d5567d9e00833a77d10afbf839210b956fdfebe22d9dee50467d4a6"
+  },
+  {
+    "id": "settings",
+    "path": "assets/nav/settings.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "User supplied navigation icon, traced contour",
+    "license": "user-supplied",
+    "sha256": "05d692f0ec143fbb70ed863f1c124bd8f78217d79c3135471231ade105292e74"
+  },
+  {
+    "id": "todo",
+    "path": "assets/nav/todo.svg",
+    "kind": "vector",
+    "logicalSize": [
+      24,
+      24
+    ],
+    "pixelRatio": null,
+    "pivot": [
+      0,
+      0
+    ],
+    "states": [
+      "normal"
+    ],
+    "source": "User supplied navigation icon, traced contour",
+    "license": "user-supplied",
+    "sha256": "e68d18938b1b5910538ade1f9bcf4a6c9f1e325173891befed24f00f9f1a68a9"
+  }
+]

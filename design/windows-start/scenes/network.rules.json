@@ -1,0 +1,49 @@
+{
+  "id": "network.rules",
+  "title": "规则与覆写",
+  "subtitle": "RULE SETS",
+  "section": "匹配顺序",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "network.rules.0",
+      "component": "RuleRow",
+      "label": "本地域名",
+      "value": "DOMAIN-SUFFIX · DIRECT",
+      "action": "proxy.updateOverrides",
+      "target": null
+    },
+    {
+      "id": "network.rules.1",
+      "component": "RuleRow",
+      "label": "媒体服务",
+      "value": "RULE-SET · MEDIA",
+      "action": "proxy.updateOverrides",
+      "target": null
+    },
+    {
+      "id": "network.rules.2",
+      "component": "RuleRow",
+      "label": "默认策略",
+      "value": "MATCH · PROXY",
+      "action": "proxy.updateOverrides",
+      "target": null
+    },
+    {
+      "id": "network.rules.3",
+      "component": "RuleRow",
+      "label": "运行模式",
+      "value": "Rule / Global / Direct",
+      "action": "proxy.setMode",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

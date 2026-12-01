@@ -1,0 +1,89 @@
+{
+  "id": "system.account",
+  "title": "个人名片",
+  "subtitle": "PERSONAL ID",
+  "section": "个人资料",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "personalProfile",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "system.account.0",
+      "component": "AccountSessionCard",
+      "label": "账户设置",
+      "value": "微软账户",
+      "action": "account.openSettings",
+      "target": null
+    },
+    {
+      "id": "system.account.1",
+      "component": "AccountSessionCard",
+      "label": "切换用户",
+      "value": "选择其他账户",
+      "action": "session.switchUser",
+      "target": null
+    },
+    {
+      "id": "system.account.2",
+      "component": "AccountSessionCard",
+      "label": "注销",
+      "value": "结束当前会话",
+      "action": "session.signOut",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true,
+  "identity": {
+    "component": "AccountSessionCard",
+    "anchor": "card.topRight",
+    "referenceCanvas": [
+      2560,
+      1440
+    ],
+    "referenceRect": [
+      1507,
+      396,
+      150,
+      39
+    ],
+    "background": "transparent",
+    "attachment": "existing profile panel; transform with artwork",
+    "brand": "assets/brand/microsoft.svg",
+    "brandWhen": "session.accountType == microsoft",
+    "lines": [
+      "session.displayName",
+      "session.email"
+    ],
+    "hideMissingEmail": true,
+    "actions": [
+      "account.openSettings",
+      "session.switchUser",
+      "session.signOut"
+    ],
+    "typography": {
+      "family": "HarmonyOS Sans",
+      "referenceFontPx": {
+        "name": 14,
+        "email": 11.8
+      },
+      "weights": {
+        "name": 700,
+        "email": 400
+      },
+      "previewMatrix": [
+        1,
+        -0.038,
+        0.064,
+        1,
+        0,
+        0
+      ],
+      "nativeTransform": "inherit profile canvas projection once"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "start.setup",
+  "title": "首次设置",
+  "subtitle": "INITIALIZATION",
+  "section": "选择菜单入口",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "start.setup.0",
+      "component": "CapabilityCard",
+      "label": "Win 键菜单",
+      "value": "设置召唤方式",
+      "action": "settings.update",
+      "target": null
+    },
+    {
+      "id": "start.setup.1",
+      "component": "CapabilityCard",
+      "label": "原生开始菜单",
+      "value": "恢复系统入口",
+      "action": "menu.openNative",
+      "target": null
+    },
+    {
+      "id": "start.setup.2",
+      "component": "CapabilityCard",
+      "label": "继续",
+      "value": "进入首页",
+      "action": "screen.navigate",
+      "target": "start.home"
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

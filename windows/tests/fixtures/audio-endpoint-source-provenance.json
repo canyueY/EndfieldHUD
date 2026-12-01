@@ -1,0 +1,19 @@
+{
+  "audioBackend": "AudioVolumeMath + in-memory SystemEventLog",
+  "exporterSHA256": {
+    "windows/tools/audio_reference.sh": "ed68cbbd357f4a457947cd606b1215491245dc468473841472648ce8e3fa7fe2",
+    "windows/tools/audio_reference.swift": "d7943625f319a80fd1e49be51a3daa0b36728545294fd50353b521d811d7526b"
+  },
+  "fixture": "windows/tests/fixtures/audio-endpoint-source.json",
+  "input": "synthetic fixtures only; CFFIXED_USER_HOME injected",
+  "regenerate": "bash windows/tools/audio_reference.sh <new-output-directory> [<module-cache>] (macOS)",
+  "sourceAuthority": "79bc6651959977d3c6aa89c8faeedb155a15f20d",
+  "sourceSHA256": {
+    "Sources/AudioDeviceController.swift": "0acebd4f57ef07185a902dfe843a94bf4169a412740e62fd86da82e9f2bb59e5",
+    "Sources/AudioTopologyWatcher.swift": "8f22265516e077bf6b1ca93c6fd5539e395b0b441f01dced9522995b4f3b43c3",
+    "Sources/PerAppAudioController.swift": "285eddbdef687b8cde06527b157afdde6922c91056df195cc831b9a6a70f9871",
+    "Sources/SystemEventLog.swift": "c91e00dc62c35b941ddbb6694eee2a8f5e7140cac1ae29a3063db36530ff68be",
+    "Sources/SystemEventRecorder.swift": "4d5851f6767c463a5eda7ed1b44d29a6793e05313a7149a45230bc020f77b672"
+  },
+  "windowsCreated": false
+}

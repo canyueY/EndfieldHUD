@@ -1,0 +1,65 @@
+{
+  "id": "apps.all",
+  "title": "全部应用",
+  "subtitle": "APPLICATIONS",
+  "section": "应用目录",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "rows",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "apps.all.0",
+      "component": "AppListRow",
+      "label": "画图",
+      "value": "Windows 应用",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "apps.all.1",
+      "component": "AppListRow",
+      "label": "记事本",
+      "value": "Windows 应用",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "apps.all.2",
+      "component": "AppListRow",
+      "label": "资源管理器",
+      "value": "系统工具",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "apps.all.3",
+      "component": "AppListRow",
+      "label": "终端",
+      "value": "开发工具",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "apps.all.4",
+      "component": "AppListRow",
+      "label": "计算器",
+      "value": "实用工具",
+      "action": "app.launch",
+      "target": null
+    },
+    {
+      "id": "apps.all.5",
+      "component": "AppListRow",
+      "label": "设置",
+      "value": "系统管理",
+      "action": "app.launch",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}

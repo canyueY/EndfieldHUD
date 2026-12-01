@@ -1,0 +1,46 @@
+交给 Grok 的 Windows 开始菜单与代理代码任务
+
+项目目录：D:\HuaweiMoveData\Users\残月Y\Desktop\终末地UI菜单
+先阅读同目录 01-完整方案.txt、02-Astra-UI美术任务书.txt 与 contracts.v1.json。UI 和美术规格由 GPT-6.2 Astra 提供；你的职责是原生渲染接入、真实 Windows 能力、代理系统、持久化、测试与交付。
+
+P0 先完成基线与可行性：
+• 当前目录是源码副本，本次 git status 返回非仓库；先建立独立、可回退的版本管理工作副本，保存来源和许可，不覆盖用户数据。
+• 本机 Windows 11 25H2 x64 26200.9974，VS2022 MSVC19.40。检查 .visual-audit-build/build.log；reader_state.cpp:27 的 gate/detailGate 成员声明导致该工具链编译失败。先最小修复并回归，不能把级联错误逐项乱改。
+• 核对运行时导出输入、资源 manifest、shader/font/scene 包。给出一条干净机器可复现构建/打包命令；当前 18 组视觉测试已过，但完整运行和截图仍待验证。
+• 独立验证单独 Win 接管、组合键透传、输入法、焦点、多显示器、锁屏、RDP、Explorer 重启。原开始按钮接管单列可行性与兼容结果，不使用杀死系统菜单进程作为方案。
+
+架构：沿用 C++20、Win32、D3D11、DirectWrite、TSF/UIA；实现 StartMenuHost。把导航和共享文本输入从 Notes 所有权中提取，原 HUD 模块通过 ModuleOwner 挂载。可选游戏/地图/小游戏素材缺失不应阻塞启动器。
+
+新增服务与仓库：
+AppCatalog、PinStore、SearchBroker、RecentProvider、SystemActionService、CapabilityRegistry、StartActivationBroker、FocusNavigator、ProxyBroker、ProxyConfigRepository、ProxyCoreSupervisor。新模块沿用共享异步执行器和截止时间调度；OS 激活/网络服务可以有专职适配器，但不要为每个画面新增轮询线程与计时器。
+
+真实功能范围：全部应用/Win32+lnk+AUMID、固定和文件夹、拖拽重排、中文本地检索、Windows Search、最近/常用/新增、应用右键动作、账户和电源、系统工具、24 个原 HUD 模块、系统受限能力的委托入口。严格执行完整方案 F01—F13；所有成功状态必须来自执行结果或读回，不能在收到点击时预先显示成功。
+
+Win 键：输入钩子在专用线程中只识别与投递事件；左右 Win、长按/重复、组合键、注入输入分开处理，保持原系统快捷键。低级钩子静默移除的风险要有恢复和退出策略。原生菜单 fallback 是可用功能；接管失败时恢复系统行为。不得在渲染、网络或索引任务中执行阻塞 hook。
+
+资源接入：将 Astra 的 tokens、SVG/路径、位图、布局、hit shapes、状态和 timeline 转换为现有 design::* 图层。新增 scene/layout 格式必须校验并版本化；当前 ResourceLocator 的 hash 清单和缺失资源隔离继续使用。用语义 Action ID 对接业务，禁止靠图层顺序或显示文案猜操作。
+
+双方接口：以 contracts.v1.json 为接口草案。在开始批量实现前，冻结结构和必选字段，增补 JSON Schema 与生成的 C++ 类型。ViewModel 不含明文订阅 URL/密钥；所有动作有 requestId，返回 typed result 和 readback revision。搜索/图标/网络响应携带 generation，丢弃过期结果。schema 不兼容变更升版本。
+
+交互：集中 FocusNavigator 管理 Tab/Shift+Tab、方向键、Home/End、翻页、Enter/Space、菜单键和 Esc；Focus ring 与 UIA 同步；IME 组合状态不能触发错误的快捷键。透视命中通过与渲染一致的矩阵转换。菜单和 Popover 必须钳制边界、翻转、限高滚动；高对比度和减少动态效果有可用路径。
+
+Clash 两模式：先实现外部 controller 附着适配，支持版本/能力探测；再实现固定版本 mihomo 托管进程及可选提权服务。不要假定本机 Clash for Windows 的 controller 端口和 secret；由用户配置连接，旧内核不具备的能力明确禁用。无需修改第三方客户端私有数据。
+
+代理功能：本地 YAML/订阅导入与更新、配置切换、策略组/节点、延迟、Rule/Global/Direct、系统代理/TUN/DNS、规则/覆写、连接/日志/流量、内核启停与升级回退。原始配置、用户覆写、受管字段、effective 配置分离。校验→暂存→应用→读回→失败恢复，保存 last-known-good。验证 CLI 参数和 API 以固定内核版本为准，不凭名称猜测协议。
+
+服务和系统状态：普通 UI 无需管理员权限；TUN/服务仅在用户操作时请求系统授权。托管 controller 绑定 loopback 并设随机密钥；本机 IPC 按用户 ACL 验证。订阅和密钥用 Windows 凭据保护存储。系统代理原值（包括 PAC、自动检测）与拥有权分开记录；只恢复仍由本程序拥有的设置，不覆盖外部后续修改。核对端口、双代理、DNS 与虚拟网卡冲突。菜单隐藏不等于强制停内核；退出/卸载行为按持久化策略执行并可恢复。
+
+测试：
+1. 延续已有 reference fixtures 的组件/页面契约测试。自动截图覆盖真实原生宿主，不将 mock Web 原型截图算作生产渲染验证。
+2. 增加 AppCatalog/索引取消/固定事务/能力探测/Win 键状态机/UIA/IME/DPI 的关键行为测试。
+3. 代理用 mock controller 做超时与错误注入，再用实际固定内核完成闭环；TUN 与系统代理在测试账户/可恢复环境下验证。
+4. 破坏性系统动作使用可注入适配器做自动测试，真实关机/注销等由受控人工验收，不能在常规测试时执行。
+5. 截图回归记录系统版本、DPI、语言、字体、主题、资源版本、fixture 与动画采样时间；动态数值区域单独处理，不能用大面积忽略区域掩盖偏差。
+
+阶段产出：P0 可运行宿主与激活 PoC；P1 契约与四张母版接入；P2 真实启动/搜索/固定闭环；P3 代理两模式闭环；P4 全矩阵与兼容；P5 视觉对齐、性能、安装升级回退。第一版界面不能只展示已有快捷方式，且不能把系统委托成功说成对应内容已内嵌复刻。
+
+性能目标和最终验收详见完整方案。记录 UI 与内核的 CPU/内存各自预算，隐藏时 UI 不渲染、不高频刷代理流量；索引和图标分批异步加载，长列表虚拟化。
+
+发布：保留原项目 MIT 声明与 CREDITS 中游戏素材排除说明；对每个美术资源标记可分发来源。固定 mihomo 版本、许可、校验和、来源与对应源码交付方式，工程进程隔离不等于自动豁免许可要求。安装/更新失败可回退；卸载不遗留本程序拥有的 hook、启动项、代理、服务或 TUN 设置。
+
+文件所有权：你修改 windows/、构建测试和资源转换；Astra 修改 design/windows-start/。共享 contracts 先协商后冻结，生产接入出现偏差时提交测量结果和截图给 Astra，不自行改变主风格来迁就实现。

@@ -1,0 +1,22 @@
+{
+  "id": "RecentDocumentCard",
+  "hover": {
+    "seconds": 0.22,
+    "curve": "standard"
+  },
+  "press": {
+    "seconds": 0.1,
+    "curve": "standard"
+  },
+  "enter": {
+    "native": "DesignMotion::enterAt",
+    "seconds": 0.38,
+    "delay": "staggerDelay(index)"
+  },
+  "leave": {
+    "native": "DesignMotion::leaveAt",
+    "seconds": 0.13
+  },
+  "interrupt": "sample presentation transform before retarget",
+  "reducedMotion": "apply end pose immediately"
+}

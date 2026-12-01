@@ -1,0 +1,19 @@
+#include "modules/event_log.hpp"
+#include <cstdio>
+#include <iostream>
+#include <limits>
+#include <stdexcept>
+namespace m=endfield::modules;
+namespace {unsigned checks{};}
+namespace {
+void check(bool value,const char*message){++checks;if(!value)throw std::runtime_error(message);}template<class F>void rejects(F fn){bool failed{};try{fn();}catch(const std::exception&){failed=true;}check(failed,"Malformed source event input must reject");}
+std::string id(unsigned n){char buffer[64];std::snprintf(buffer,sizeof(buffer),"00000000-0000-0000-0000-%012u",n);return buffer;}
+void model(){m::EventLog log(3);check(log.capacity()==3&&log.events().empty(),"Isolated model starts empty without provider or file");for(unsigned n=1;n<=5;++n)log.record(id(n),m::EventKind::clipboardCopied,n,{{"kind","text"},{"text","PRIVATE_BODY"},{"path","/private/secret"}});check(log.events().size()==3&&log.events().front().id==id(5)&&log.events().back().id==id(3),"Source newest-first bounded capacity");check(log.events()[0].metadata==m::EventMetadata{{"kind","text"}},"Clipboard payload never enters allowlisted metadata");
+    const auto revision=log.revision();rejects([&]{log.record(id(5),m::EventKind::overlayOpened,6);});rejects([&]{log.record(id(6),m::EventKind::overlayOpened,std::numeric_limits<double>::quiet_NaN());});check(log.revision()==revision&&log.events().size()==3,"Malformed record leaves bounded model unchanged");log.clear();auto cleared=log.revision();log.clear();check(log.events().empty()&&log.revision()==cleared+1,"Even empty clear is explicit but never records itself");
+    auto app=m::sanitizedEventMetadata(m::EventKind::appShortcutOpened,{{"app","  Example\n\tTool  "}});check(app.at("app")=="Example Tool","Exact source ASCII whitespace compaction");check(m::sanitizedEventMetadata(m::EventKind::appShortcutOpened,{{"app","/private/App"}}).empty(),"App path never becomes an event name");check(m::sanitizedEventMetadata(m::EventKind::shelfAdded,{{"filename","C:\\private\\Project.pdf"}}).at("filename")=="Project.pdf","Only basename survives shelf metadata");check(m::sanitizedEventMetadata(m::EventKind::accountAction,{{"action","linked"},{"token","secret"},{"uid","hidden"}})==m::EventMetadata{{"action","linked"}},"Account secrets and identity are discarded");
+    check(m::sanitizedEventMetadata(m::EventKind::appShortcutOpened,{{"app",std::string(200,'a')}}).at("app")==std::string(160,'a'),"Source ASCII byte bound exact");check(m::sanitizedEventMetadata(m::EventKind::audioDeviceConnected,{{"device","扬声器"}}).at("device")=="扬声器","Already-short Unicode names retain source UTF8");std::string longUnicode;for(unsigned n=0;n<70;++n)longUnicode+="字";rejects([&]{m::sanitizedEventMetadata(m::EventKind::audioDeviceConnected,{{"device",longUnicode}});});const auto compact=m::sanitizedEventMetadata(m::EventKind::audioDeviceConnected,{{"device",longUnicode}},[](auto){return "字";});check(compact.at("device")=="字","Explicit Unicode grapheme adapter is bounded and injected");
+    for(unsigned kind=0;kind<32;++kind){const auto value=static_cast<m::EventKind>(kind);check(!m::eventKindKey(value).empty()&&!m::eventKindTitle(value).empty()&&!m::eventCategoryKey(m::eventCategory(value)).empty(),"Every source event kind has original category/title");const auto sanitized=m::sanitizedEventMetadata(value,{{"body","secret"},{"token","secret"},{"path","secret"}});check(sanitized.empty(),"Unknown metadata remains absent for every kind");}
+    m::EventLog one(0),max(999);check(one.capacity()==1&&max.capacity()==500,"Capacity matches source clamp");
+}
+}
+int main(){try{model();std::cout<<"PASS "<<checks<<" Event Log model checks (the sentences, filters and metadata allowlist against the 1.3.0 Mac oracle: utility_canvases_tests)\n";return 0;}catch(const std::exception&e){std::cerr<<"FAIL after "<<checks<<": "<<e.what()<<'\n';return 1;}}

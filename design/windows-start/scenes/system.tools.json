@@ -1,0 +1,57 @@
+{
+  "id": "system.tools",
+  "title": "常用位置",
+  "subtitle": "LOCATIONS",
+  "section": "系统位置",
+  "viewport": [
+    590,
+    510
+  ],
+  "layout": "tiles",
+  "scroll": "body",
+  "items": [
+    {
+      "id": "system.tools.0",
+      "component": "SystemLocationTile",
+      "label": "下载",
+      "value": "用户文件夹",
+      "action": "system.openLocation",
+      "target": null
+    },
+    {
+      "id": "system.tools.1",
+      "component": "SystemLocationTile",
+      "label": "文档",
+      "value": "用户文件夹",
+      "action": "system.openLocation",
+      "target": null
+    },
+    {
+      "id": "system.tools.2",
+      "component": "SystemLocationTile",
+      "label": "图片",
+      "value": "用户文件夹",
+      "action": "system.openLocation",
+      "target": null
+    },
+    {
+      "id": "system.tools.3",
+      "component": "SystemLocationTile",
+      "label": "任务管理器",
+      "value": "系统工具",
+      "action": "system.openTool",
+      "target": null
+    },
+    {
+      "id": "system.tools.4",
+      "component": "SystemLocationTile",
+      "label": "Windows 设置",
+      "value": "系统工具",
+      "action": "system.openTool",
+      "target": null
+    }
+  ],
+  "header": "HUDModuleTitle",
+  "motion": "DesignMotion::enterAt",
+  "fixture": true
+}
