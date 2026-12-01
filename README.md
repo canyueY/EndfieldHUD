@@ -1,9 +1,10 @@
-<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/hero.png" alt="ENDFIELD HUD: a desktop HUD for Mac &amp; Windows, v1.3.1" width="100%"></a>
+# EndfieldHUD
+
+<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1-build20"><img src="docs/media/readme/panels/hero.png" alt="EndfieldHUD" width="100%"></a>
 
 <p align="center">
-  <a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/button-release.png" alt="Latest release v1.3.1" height="36"></a>
+  <a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1-build20"><img src="docs/media/readme/panels/button-release.png" alt="Latest release v1.3.1" height="36"></a>
   <a href="LICENSE"><img src="docs/media/readme/panels/button-license.png" alt="License: MIT" height="36"></a>
-  <a href="#installation"><img src="docs/media/readme/panels/button-platform.png" alt="Platform: macOS / Windows" height="36"></a>
   <a href="https://github.com/canyueY/EndfieldHUD/issues"><img src="docs/media/readme/panels/button-feedback.png" alt="Report bugs or give suggestions" height="36"></a>
 </p>
 
@@ -15,83 +16,22 @@
   <a href="README.ko.md"><img src="docs/media/readme/panels/lang-ko.png" alt="한국어" height="36"></a>
 </p>
 
-<p align="center">
-  A little bit of <i>Arknights: Endfield</i> on your Mac or Windows PC.<br>
-  Open a layered, animated HUD with a hotkey or from the menu bar for notes, files, music, game stats, and everyday tools.
-</p>
+EndfieldHUD brings an *Arknights: Endfield*–inspired overlay to the desktop. The Windows Start Menu Edition puts a searchable launcher on the left and everyday tools like notes, files, music, and system status on the right.
 
-<br>
+- **Home Search** finds installed apps, indexed local files, Windows settings, HUD modules, and tasks. It supports pinyin initials and quick calculations.
+- **Tasks** lets you set priorities and reminders, export an `.ics` file for Windows Calendar, and schedule Windows notifications with the installed edition.
+- **Clash** displays proxy groups, rules, connections, and logs when a compatible controller is connected.
+- **Interface languages** include English, Simplified Chinese, Traditional Chinese, Japanese, and Korean.
 
 <a name="installation"></a>
-<img src="docs/media/readme/panels/section-01-install.png" alt="//INSTALLATION" width="100%">
 
-<img src="docs/media/readme/panels/sub-macos.png" alt="macOS: Apple silicon / Intel" width="100%">
+## Install on Windows
 
-<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/banner-macos.png" alt="macOS: PKG / DMG" width="100%"></a>
+Build 20 is available for **Windows 11 x64**. Run the installer, or extract the portable ZIP and open `EndfieldHUD.exe`. Open the HUD from the system tray or press <kbd>Ctrl</kbd> + <kbd>`</kbd>. You can change the shortcut in Hotkeys.
 
-<sub>※ EndfieldHUD lives in the menu bar. One hotkey brings the HUD up over whatever you're doing.</sub>
+[Installer (EXE)](https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1-build20/EndfieldHUD-1.3.1-build20-windows-x64-setup.exe) · [Portable (ZIP)](https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1-build20/EndfieldHUD-1.3.1-build20-windows-x64-portable.zip) · [SHA-256 checksums](https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1-build20/EndfieldHUD-1.3.1-build20-windows-x64-SHA256SUMS.txt) · [Release notes](https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1-build20)
 
-<table>
-<tr>
-<td width="120"><img src="docs/media/readme/panels/chip-download.png" alt="Download" width="112"></td>
-<td><a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-Installer.pkg"><b>PKG installer</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-macOS.dmg"><b>DMG</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases">All releases</a></td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-update.png" alt="Update" width="112"></td>
-<td>Already installed? Click <b>Check Update</b> in the menu bar.</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-install.png" alt="Install" width="112"></td>
-<td>1. Open the DMG and drag <b>EndfieldHUD.app</b> into <b>Applications</b>, or run the PKG installer.<br>2. Open EndfieldHUD from Applications. Look for its icon in the menu bar.</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-open.png" alt="Open" width="112"></td>
-<td>Press <kbd>Ctrl</kbd> + <kbd>`</kbd> to open the HUD (<a href="docs/system-overlay.md">how it works</a>). You can change the hotkey in <b>Hotkeys</b>.</td>
-</tr>
-</table>
-
-> [!WARNING]
-> If macOS blocks the app, go to **System Settings → Privacy & Security → Open Anyway**, then confirm. The app isn't notarized by Apple yet.
-
-<br>
-
-<img src="docs/media/readme/panels/sub-windows.png" alt="Windows: Windows 11 x64" width="100%">
-
-<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/banner-windows.png" alt="Windows: Setup EXE / Portable ZIP" width="100%"></a>
-
-<sub>※ On Windows, EndfieldHUD lives in the notification area (system tray). Same HUD, same hotkey.</sub>
-
-<table>
-<tr>
-<td width="120"><img src="docs/media/readme/panels/chip-download.png" alt="Download" width="112"></td>
-<td><a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-windows-x64-setup.exe"><b>Setup EXE</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-windows-x64-portable.zip"><b>Portable ZIP</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases">All releases</a></td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-update.png" alt="Update" width="112"></td>
-<td>Already installed? Click <b>Check for updates</b> in <b>About</b>, or run a newer setup over it. Your data stays.</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-install.png" alt="Install" width="112"></td>
-<td>1. Run the setup. It installs for your account only (no administrator permission needed) and adds EndfieldHUD to the Start menu.<br>2. Keep <b>Launch at login</b> ticked if you want it to start when you sign in. Choose <b>Install</b>, then <b>Open EndfieldHUD</b>.</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-open.png" alt="Open" width="112"></td>
-<td>Look for its icon in the notification area instead of the menu bar. Press <kbd>Ctrl</kbd> + <kbd>`</kbd> to open the HUD, same as on the Mac. You can change it in <b>Hotkeys</b>.</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-portable.png" alt="Portable" width="112"></td>
-<td>Don't want to install? Unzip the portable ZIP anywhere and run <b>EndfieldHUD.exe</b>. It has no Start menu entry and no Calendar reminder notifications.</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-uninstall.png" alt="Uninstall" width="112"></td>
-<td>Go to <b>Settings → Apps → Installed apps → EndfieldHUD → Uninstall</b>. Your data stays unless you tick <b>Also delete my EndfieldHUD data</b>.</td>
-</tr>
-</table>
-
-> [!WARNING]
-> If Windows SmartScreen shows **Windows protected your PC**, choose **More info → Run anyway**. The app isn't code-signed yet.
-
-<br>
+The repository also includes the [macOS implementation](Sources). This release publishes Windows packages only.
 
 <img src="docs/media/readme/panels/sub-linux.png" alt="Linux: Hyprland / Community port" width="100%">
 

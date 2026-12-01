@@ -1,9 +1,10 @@
-<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/hero.zh-tw.png" alt="ENDFIELD HUD：適用於 Mac 和 Windows 的桌面 HUD，v1.3.1" width="100%"></a>
+# EndfieldHUD
+
+<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1-build20"><img src="docs/media/readme/panels/hero.zh-tw.png" alt="EndfieldHUD" width="100%"></a>
 
 <p align="center">
-  <a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/button-release.png" alt="最新版本 v1.3.1" height="36"></a>
+  <a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1-build20"><img src="docs/media/readme/panels/button-release.png" alt="最新版本 v1.3.1" height="36"></a>
   <a href="LICENSE"><img src="docs/media/readme/panels/button-license.png" alt="授權：MIT" height="36"></a>
-  <a href="#installation"><img src="docs/media/readme/panels/button-platform.png" alt="平台：macOS / Windows" height="36"></a>
   <a href="https://github.com/canyueY/EndfieldHUD/issues"><img src="docs/media/readme/panels/button-feedback.zh-tw.png" alt="回報問題或提出建議" height="36"></a>
 </p>
 
@@ -15,83 +16,22 @@
   <a href="README.ko.md"><img src="docs/media/readme/panels/lang-ko.png" alt="한국어" height="36"></a>
 </p>
 
-<p align="center">
-  一款能讓你成為真正的管理員的軟體<br>
-  只需要按快速鍵或點選選單列，就能開啟終末地的終端——你可以寫便箋、放檔案、聽音樂、看遊戲資料，以及使用各種日常小工具
-</p>
+EndfieldHUD 是一款受《明日方舟：終末地》啟發的桌面 HUD。Windows 開始功能表版左側是應用程式啟動器與搜尋，右側可開啟便箋、檔案架、音樂和系統狀態等工具。
 
-<br>
+- **首頁搜尋**支援已安裝的應用程式、已建立索引的本機檔案、Windows 設定、HUD 模組和待辦，也支援拼音首字母和快速計算。
+- **待辦**可設定優先順序和提醒，匯出 `.ics` 後可在 Windows 行事曆匯入。安裝版支援 Windows 系統通知。
+- **Clash 面板**連線至相容控制器後，可切換代理節點並查看規則、連線和記錄。
+- **介面語言**支援繁體中文、简体中文、English、日本語和 한국어。
 
 <a name="installation"></a>
-<img src="docs/media/readme/panels/section-01-install.zh-tw.png" alt="//安裝" width="100%">
 
-<img src="docs/media/readme/panels/sub-macos.zh-tw.png" alt="macOS：Apple 晶片 / Intel" width="100%">
+## 安裝 Windows 版
 
-<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/banner-macos.png" alt="macOS：PKG / DMG" width="100%"></a>
+Build 20 適用於 **Windows 11 x64**。執行安裝程式，或解壓縮可攜版後執行 `EndfieldHUD.exe`。從系統匣或按 <kbd>Ctrl</kbd> + <kbd>`</kbd> 開啟 HUD，快速鍵可在應用程式內變更。
 
-<sub>※ EndfieldHUD 會出現在選單列裡。按一下快速鍵，HUD 就會出現在所有軟體的上方</sub>
+[安裝程式（EXE）](https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1-build20/EndfieldHUD-1.3.1-build20-windows-x64-setup.exe) · [可攜版（ZIP）](https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1-build20/EndfieldHUD-1.3.1-build20-windows-x64-portable.zip) · [SHA-256 校驗檔](https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1-build20/EndfieldHUD-1.3.1-build20-windows-x64-SHA256SUMS.txt) · [版本說明](https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1-build20)
 
-<table>
-<tr>
-<td width="120"><img src="docs/media/readme/panels/chip-download.zh-tw.png" alt="下載" width="112"></td>
-<td><a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-Installer.pkg"><b>PKG 安裝程式</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-macOS.dmg"><b>DMG</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases">所有版本</a></td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-update.zh-tw.png" alt="更新" width="112"></td>
-<td>已經裝過 EndfieldHUD 了？在選單列點選<b>檢查更新</b></td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-install.zh-tw.png" alt="安裝" width="112"></td>
-<td>1. 開啟 DMG，把 <b>EndfieldHUD.app</b> 拖進 <b>Applications（應用程式）</b>，也可以執行 PKG 安裝程式。<br>2. 從「應用程式」開啟 EndfieldHUD，選單列裡會出現它的圖示</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-open.zh-tw.png" alt="開啟" width="112"></td>
-<td>按 <kbd>Ctrl</kbd> + <kbd>`</kbd> 開啟 HUD（<a href="docs/system-overlay.md">運作方式</a>）。快速鍵可以到<b>設定</b>裡修改</td>
-</tr>
-</table>
-
-> [!WARNING]
-> 如果 macOS 擋住了 App，到**系統設定 → 隱私權與安全性 → 強制打開**，再確認一次。這是因為 App 目前還沒有經過 Apple 公證
-
-<br>
-
-<img src="docs/media/readme/panels/sub-windows.zh-tw.png" alt="Windows：Windows 11 x64" width="100%">
-
-<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/banner-windows.png" alt="Windows：安裝程式（EXE）/ 免安裝版（ZIP）" width="100%"></a>
-
-<sub>※ 在 Windows 上，EndfieldHUD 待在通知區域（系統匣）裡。同樣的 HUD，同樣的快速鍵</sub>
-
-<table>
-<tr>
-<td width="120"><img src="docs/media/readme/panels/chip-download.zh-tw.png" alt="下載" width="112"></td>
-<td><a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-windows-x64-setup.exe"><b>安裝程式（EXE）</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-windows-x64-portable.zip"><b>免安裝版（ZIP）</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases">所有版本</a></td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-update.zh-tw.png" alt="更新" width="112"></td>
-<td>已經裝過 EndfieldHUD 了？在<b>關於</b>裡點選<b>檢查更新</b>，或直接執行新版安裝程式覆蓋安裝，資料會保留</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-install.zh-tw.png" alt="安裝" width="112"></td>
-<td>1. 執行安裝程式（不需要系統管理員權限），跟著螢幕上的提示安裝。安裝完後會在「開始」功能表加入 EndfieldHUD。<br>2. 想開機時自動啟動就勾選<b>登入時啟動</b>。接著點<b>安裝</b>，再點<b>開啟 EndfieldHUD</b></td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-open.zh-tw.png" alt="開啟" width="112"></td>
-<td>圖示會在通知區域（系統匣），不在選單列。跟 Mac 一樣，按 <kbd>Ctrl</kbd> + <kbd>`</kbd> 開啟 HUD，快速鍵可以到<b>快速鍵</b>裡修改</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-portable.zh-tw.png" alt="免安裝版" width="112"></td>
-<td>不想安裝？下載 ZIP 版，解壓縮到任何位置，執行 <b>EndfieldHUD.exe</b> 即可。不過軟體並不會加入「開始」功能表，你也收不到日曆提醒通知</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-uninstall.zh-tw.png" alt="解除安裝" width="112"></td>
-<td>要解除安裝，到<b>設定 → 應用程式 → 已安裝的應用程式 → EndfieldHUD → 解除安裝</b>。除非勾選<b>同時刪除我的 EndfieldHUD 資料</b>，否則資料都會保留</td>
-</tr>
-</table>
-
-> [!WARNING]
-> 如果 Windows SmartScreen 跳出**Windows 已保護您的電腦**，點**其他資訊 → 仍要執行**。這是因為 App 目前還沒有進行簽署
-
-<br>
+儲存庫同時保留 [macOS 版原始碼](Sources)。本次發行提供 Windows 版本的安裝程式和可攜版。
 
 <img src="docs/media/readme/panels/sub-linux.zh-tw.png" alt="Linux：Hyprland / 社群移植版" width="100%">
 

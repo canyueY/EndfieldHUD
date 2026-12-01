@@ -1,9 +1,10 @@
-<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/hero.ja.png" alt="ENDFIELD HUD：Mac と Windows のためのデスクトップ HUD、v1.3.1" width="100%"></a>
+# EndfieldHUD
+
+<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1-build20"><img src="docs/media/readme/panels/hero.ja.png" alt="EndfieldHUD" width="100%"></a>
 
 <p align="center">
-  <a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/button-release.png" alt="最新リリース v1.3.1" height="36"></a>
+  <a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1-build20"><img src="docs/media/readme/panels/button-release.png" alt="最新リリース v1.3.1" height="36"></a>
   <a href="LICENSE"><img src="docs/media/readme/panels/button-license.png" alt="ライセンス：MIT" height="36"></a>
-  <a href="#installation"><img src="docs/media/readme/panels/button-platform.png" alt="プラットフォーム：macOS / Windows" height="36"></a>
   <a href="https://github.com/canyueY/EndfieldHUD/issues"><img src="docs/media/readme/panels/button-feedback.ja.png" alt="不具合の報告・ご意見" height="36"></a>
 </p>
 
@@ -15,83 +16,22 @@
   <a href="README.ko.md"><img src="docs/media/readme/panels/lang-ko.png" alt="한국어" height="36"></a>
 </p>
 
-<p align="center">
-  本物の管理人になれるアプリ<br>
-  ショートカットやメニューバーから、エンドフィールドの端末を開けます——メモ、ファイル、音楽、ゲームの情報、毎日使うツールをひとまとめに
-</p>
+EndfieldHUD は『アークナイツ：エンドフィールド』をモチーフにしたデスクトップ HUD です。Windows スタートメニュー版では、左側に検索とランチャー、右側にメモ、ファイル、音楽、システム情報などのツールを配置しています。
 
-<br>
+- **ホーム検索**では、インストール済みアプリ、インデックス済みのローカルファイル、Windows 設定、HUD モジュール、タスクを探せます。ピンインの頭文字検索と簡易計算にも対応しています。
+- **タスク**には優先度とリマインダーを設定できます。`.ics` として書き出して Windows カレンダーに取り込めます。インストーラー版では Windows の通知も利用できます。
+- **Clash パネル**では、対応コントローラーに接続してプロキシの切り替えやルール、接続、ログの確認ができます。
+- **対応言語**は日本語、English、简体中文、繁體中文、한국어です。
 
 <a name="installation"></a>
-<img src="docs/media/readme/panels/section-01-install.ja.png" alt="//インストール" width="100%">
 
-<img src="docs/media/readme/panels/sub-macos.ja.png" alt="macOS：Apple シリコン / Intel" width="100%">
+## Windows 版のインストール
 
-<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/banner-macos.png" alt="macOS：PKG / DMG" width="100%"></a>
+Build 20 は **Windows 11 x64** 向けです。インストーラーを実行するか、ポータブル版を展開して `EndfieldHUD.exe` を起動してください。通知領域から、または <kbd>Ctrl</kbd> + <kbd>`</kbd> で HUD を開けます。ショートカットはアプリ内で変更できます。
 
-<sub>※ EndfieldHUD はメニューバーに表示されます。ショートカットひとつで、すべてのアプリの上に HUD が開きます</sub>
+[インストーラー（EXE）](https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1-build20/EndfieldHUD-1.3.1-build20-windows-x64-setup.exe) · [ポータブル版（ZIP）](https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1-build20/EndfieldHUD-1.3.1-build20-windows-x64-portable.zip) · [SHA-256 チェックサム](https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1-build20/EndfieldHUD-1.3.1-build20-windows-x64-SHA256SUMS.txt) · [リリースノート](https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1-build20)
 
-<table>
-<tr>
-<td width="120"><img src="docs/media/readme/panels/chip-download.ja.png" alt="ダウンロード" width="112"></td>
-<td><a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-Installer.pkg"><b>PKG インストーラ</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-macOS.dmg"><b>DMG</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases">すべてのリリース</a></td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-update.ja.png" alt="アップデート" width="112"></td>
-<td>すでに EndfieldHUD を使っている場合は、メニューバーの <b>更新を確認</b>をクリック</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-install.ja.png" alt="インストール" width="112"></td>
-<td>1. DMG を開いて <b>EndfieldHUD.app</b> を <b>Applications（アプリケーション）</b> にドラッグするか、PKG インストーラを実行します。<br>2. 「アプリケーション」から EndfieldHUD を開くと、メニューバーにアイコンが表示されます</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-open.ja.png" alt="起動" width="112"></td>
-<td><kbd>Ctrl</kbd> + <kbd>`</kbd> で HUD を開きます（<a href="docs/system-overlay.md">しくみ</a>）。キーは <b>設定</b>で変更できます</td>
-</tr>
-</table>
-
-> [!WARNING]
-> macOS にブロックされた場合は、**システム設定 → プライバシーとセキュリティ → このまま開く**から確認して開いてください。アプリがまだ Apple の公証を受けていないためです
-
-<br>
-
-<img src="docs/media/readme/panels/sub-windows.ja.png" alt="Windows：Windows 11 x64" width="100%">
-
-<a href="https://github.com/canyueY/EndfieldHUD/releases/tag/v1.3.1"><img src="docs/media/readme/panels/banner-windows.png" alt="Windows：セットアップ（EXE）/ ポータブル版（ZIP）" width="100%"></a>
-
-<sub>※ Windows では、EndfieldHUD は通知領域（システムトレイ）に常駐します。HUD もショートカットも Mac と同じです</sub>
-
-<table>
-<tr>
-<td width="120"><img src="docs/media/readme/panels/chip-download.ja.png" alt="ダウンロード" width="112"></td>
-<td><a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-windows-x64-setup.exe"><b>セットアップ（EXE）</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases/download/v1.3.1/EndfieldHUD-1.3.1-build20-windows-x64-portable.zip"><b>ポータブル版（ZIP）</b></a> / <a href="https://github.com/canyueY/EndfieldHUD/releases">すべてのリリース</a></td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-update.ja.png" alt="アップデート" width="112"></td>
-<td>すでに EndfieldHUD を使っている場合は、<b>このアプリについて</b>の <b>アップデートを確認</b>をクリックするか、新しいセットアップで上書きインストールします。データは残ります</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-install.ja.png" alt="インストール" width="112"></td>
-<td>1. セットアップを実行し（管理者権限はいりません）、画面の案内に沿ってインストールします。完了するとスタートメニューに EndfieldHUD が追加されます。<br>2. PC の起動時に自動で起動したい場合は、<b>ログイン時に起動</b>にチェックを入れます。<b>インストール</b>を選び、続けて <b>EndfieldHUD を開く</b>を選びます</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-open.ja.png" alt="起動" width="112"></td>
-<td>アイコンはメニューバーではなく、通知領域（システムトレイ）に表示されます。Mac と同じく <kbd>Ctrl</kbd> + <kbd>`</kbd> で HUD を開きます。キーは <b>ショートカット</b>で変更できます</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-portable.ja.png" alt="ポータブル版" width="112"></td>
-<td>インストールしたくない場合は、ZIP 版を好きな場所に展開して <b>EndfieldHUD.exe</b> を実行するだけです。ただし、スタートメニューには追加されず、カレンダーのリマインダー通知も届きません</td>
-</tr>
-<tr>
-<td><img src="docs/media/readme/panels/chip-uninstall.ja.png" alt="アンインストール" width="112"></td>
-<td>アンインストールするには、<b>設定 → アプリ → インストールされているアプリ → EndfieldHUD → アンインストール</b>を選びます。<b>EndfieldHUD のデータも削除する</b>にチェックを入れない限り、データは残ります</td>
-</tr>
-</table>
-
-> [!WARNING]
-> Windows SmartScreen に **Windows によって PC が保護されました** と表示された場合は、**詳細情報 → 実行**を選んでください。アプリがまだコード署名されていないためです
-
-<br>
+このリポジトリには [macOS 版のソースコード](Sources) もあります。今回の配布パッケージは Windows 版です。
 
 <img src="docs/media/readme/panels/sub-linux.ja.png" alt="Linux：Hyprland / コミュニティ移植版" width="100%">
 
